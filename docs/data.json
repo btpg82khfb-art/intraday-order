@@ -1,0 +1,44 @@
+{
+ "checked": "2026-12-23T14:16+05:30",
+ "since": "2026-12-22T15:30+05:30",
+ "errors": [
+  "Moneycontrol news: no news feed could be read",
+  "Moneycontrol stocks to watch: could not find a Stocks to Watch article"
+ ],
+ "tradable": [
+  {
+   "name": "Knowledge Marine & Engineering Works Ltd",
+   "symbol": "KMEW",
+   "time": "2026-12-23T11:46+05:30",
+   "text": "Knowledge Marine & Engineering Works Limited has received a Letter of Award from Paradip Port Authority for maintenance dredging of approach channel, entrance channel, turning circles & docks at Paradip Port Authority for period of 3 years i.e., for years 2027-28, 2028-29 and 2029-30 to dredge the quantity of around 4.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b38711b-2668-42b2-8c59-353e38cd0e29.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543273/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Innovision Ltd",
+   "symbol": "INNOVISION",
+   "time": "2026-12-22T17:05+05:30",
+   "text": "Intimation of Workorder from NHAI for Mujhera Fee Plaza in the state of Uttar Pradesh as per Regulation 30 of SEBI LODR",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20b9719f-4577-46be-82e6-46abbfca2c83.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544732/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Shalimar Paints Ltd-$",
+   "symbol": "SHALPAINTS",
+   "time": "2026-12-22T16:13+05:30",
+   "text": "PFA intimation under Regulation 30 of SEBI LODR w.r.t receipt of order.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/506192d9-e00c-45c6-82e8-9ea98524e64d.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/509874/",
+   "why": "Not allowed for intraday on Zerodha"
+  }
+ ],
+ "picks": null
+}
