@@ -82,21 +82,59 @@ def snippet(bl, i):
     return t[:300]
 
 
+PAGES = ("https://www.moneycontrol.com/news/business/markets/",
+         "https://www.moneycontrol.com/news/business/markets/page-2/",
+         "https://www.moneycontrol.com/news/business/stocks/",
+         "https://www.moneycontrol.com/news/business/stocks/page-2/",
+         "https://www.moneycontrol.com/news/business/")
+
+
+def short(e):
+    return str(e).split("-> ")[-1][:60]
+
+
 def headlines(get):
-    items = []
+    """Latest Moneycontrol headlines from its RSS feeds and its own list pages."""
+    items, seen, why = [], set(), []
+
+    def add(t, u, p=None):
+        if u.startswith("/"):
+            u = "https://www.moneycontrol.com" + u
+        if len(t) >= 20 and u.startswith("https://www.moneycontrol.com/") and u not in seen:
+            seen.add(u)
+            items.append({"t": t, "u": u, "p": p})
+
     for f in FEEDS:
+        if len(why) >= 2:
+            break
         try:
             root = ET.fromstring(get(f"https://www.moneycontrol.com/rss/{f}.xml").content)
-        except Exception:
+            for it in root.iter("item"):
+                try:
+                    p = parsedate_to_datetime(it.findtext("pubDate")).astimezone(IST)
+                except Exception:
+                    p = None
+                add(clean(it.findtext("title")), (it.findtext("link") or "").strip(), p)
+        except Exception as e:
+            why.append(f"rss {f}: {short(e)}")
+    for u in PAGES:
+        try:
+            page = get(u).text
+        except Exception as e:
+            why.append(f"{u.split('moneycontrol.com')[-1]}: {short(e)}")
             continue
-        for it in root.iter("item"):
-            try:
-                p = parsedate_to_datetime(it.findtext("pubDate")).astimezone(IST)
-            except Exception:
-                p = None
-            items.append({"t": clean(it.findtext("title")), "u": (it.findtext("link") or "").strip(), "p": p})
+        for m in re.finditer(r"<a\b([^>]*)>(.*?)</a>", page, re.S | re.I):
+            attrs, inner = m.groups()
+            h = re.search(r'href="([^"#?]+\.html)"', attrs)
+            if not h or "/news/" not in h.group(1):
+                continue
+            t = clean(inner)
+            if len(t) < 20:
+                tt = re.search(r'title="([^"]+)"', attrs)
+                t = clean(tt.group(1)) if tt else t
+            add(t, h.group(1))
     if not items:
-        raise RuntimeError("no news feed could be read")
+        raise RuntimeError("nothing could be read (" + "; ".join(why) + ")")
     return items
 
 
@@ -115,20 +153,18 @@ def news_for(labels, symbol, heads, n=2):
     return out
 
 
-def find_article(get, heads):
-    pool = [h for h in heads if re.search(r"stocks? to watch", h["t"], re.I) and h["u"].startswith("https://")]
+def find_article(heads, prev=None):
+    pool = [h for h in heads if re.search(r"stocks? to watch", h["t"], re.I) or "stocks-to-watch" in h["u"]]
     if pool:
-        h = max(pool, key=lambda h: h["p"] or OLD)
-        return h["t"], h["u"], h["p"]
-    page = get("https://www.moneycontrol.com/news/business/markets/").text
-    m = re.search(r'href="(https://www\.moneycontrol\.com/news/[^"]*stocks-to-watch[^"]*)"', page)
-    if not m:
-        raise RuntimeError("could not find a Stocks to Watch article")
-    return None, m.group(1), None
+        h = max(pool, key=lambda h: h["p"] or OLD)  # on a tie, the first one listed (newest)
+        return h["t"], h["u"], h["p"], None
+    if prev and prev.get("url"):  # keep using the article found earlier today
+        return prev.get("title"), prev["url"], None, prev.get("found")
+    raise RuntimeError(f"could not find a Stocks to Watch article among {len(heads)} headlines")
 
 
-def picks(get, heads, names, mis):
-    title, url, pub = find_article(get, heads)
+def picks(get, heads, names, mis, prev=None):
+    title, url, pub, found_at = find_article(heads, prev)
     page = get(url).text
     if not title:
         m = re.search(r"<title>(.*?)</title>", page, re.S | re.I)
@@ -140,4 +176,5 @@ def picks(get, heads, names, mis):
     items = [{"symbol": s, "name": names[s].title(), "mis": mis[s], "match": ph, "text": snippet(bl, i)}
              for s, (ph, i) in sorted(found.items(), key=lambda kv: kv[1][1]) if s in mis]
     return {"title": title, "url": url, "published": pub.isoformat(timespec="minutes") if pub else None,
+            "found": found_at or datetime.now(IST).isoformat(timespec="minutes"),
             "mentioned": len(found), "items": items}

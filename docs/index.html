@@ -107,7 +107,7 @@ function render(d) {
     pk.append(el("h3", null, "Moneycontrol stocks to watch (" + d.picks.items.length + ")"));
     const src = el("div", "src"), a = link(d.picks.title, d.picks.url);
     if (a) src.append(a);
-    if (d.picks.published) src.append("  " + stamp(d.picks.published));
+    const pt = d.picks.published || d.picks.found; if (pt) src.append("  " + stamp(pt));
     pk.append(src);
     if (d.picks.items.length) d.picks.items.forEach(x => pk.append(card(x, {url: d.picks.url})));
     else pk.append(el("p", "empty", "None of the stocks named in that article can be traded intraday on Zerodha."));

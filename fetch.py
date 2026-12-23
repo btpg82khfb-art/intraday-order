@@ -196,10 +196,15 @@ def main():
             errors.append("No announcement could be matched to a symbol: BSE field names may have changed")
 
     heads = safe("Moneycontrol news", lambda: mc.headlines(lambda u: get(u, tries=1)), [])
-    pk = None
+    pk, prev = None, old.get("picks")
+    try:
+        if not (prev and now - datetime.fromisoformat(prev["found"]) < timedelta(hours=36)):
+            prev = None
+    except Exception:
+        prev = None
     if names and mis:
         pk = safe("Moneycontrol stocks to watch",
-                  lambda: mc.picks(lambda u: get(u, tries=2), heads, names, mis), None)
+                  lambda: mc.picks(lambda u: get(u, tries=2), heads, names, mis, prev), None)
     if pk is None:
         pk = old.get("picks")
     elif not pk["mentioned"]:
