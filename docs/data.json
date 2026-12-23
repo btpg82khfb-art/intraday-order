@@ -1,8 +1,19 @@
 {
- "checked": "2026-12-23T15:52+05:30",
+ "checked": "2026-12-23T16:37+05:30",
  "since": "2026-12-22T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Greenpanel Industries Ltd",
+   "symbol": "GREENPANEL",
+   "time": "2026-12-23T16:05+05:30",
+   "text": "Greenpanel Industries Ltd. informed the exchange about receipt of the Assessment order from the Income Tax Department.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7b25929-8f52-4e07-aa61-40908ceef583.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/542857/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "RailTel Corporation of India Ltd",
    "symbol": "RAILTEL",
@@ -61,6 +72,15 @@
  ],
  "excluded": [
   {
+   "name": "Bansal Roofing Products Ltd",
+   "symbol": "BRPL",
+   "time": "2026-12-23T16:37+05:30",
+   "text": "Intimation for Award of Receipt of Order under Regulation 30 of SEBI (LODR), 2015.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e80214c0-1000-45e9-a84c-80e526933a9a.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/538546/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
    "name": "Indobell Insulations Ltd",
    "symbol": "INDOBELL",
    "time": "2026-12-23T14:48+05:30",
@@ -83,7 +103,7 @@
   "title": "Stocks to Watch Today: Ion Exchange, NBCC, Vedanta Aluminium, HG Infra Engg, Svatantra Microfin, Sillverton, Indo Tech Transformers, BEL in focus on 23 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-nbcc-vedanta-aluminium-hg-infra-engg-svatantra-microfin-sillverton-indo-tech-transformers-bel-in-focus-on-23-december-14109718.html",
   "published": null,
-  "found": "2026-12-23T15:52+05:30",
+  "found": "2026-12-23T16:37+05:30",
   "mentioned": 30,
   "items": [
    {
