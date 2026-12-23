@@ -1,11 +1,19 @@
 {
- "checked": "2026-12-23T14:16+05:30",
+ "checked": "2026-12-23T14:35+05:30",
  "since": "2026-12-22T15:30+05:30",
- "errors": [
-  "Moneycontrol news: no news feed could be read",
-  "Moneycontrol stocks to watch: could not find a Stocks to Watch article"
- ],
+ "errors": [],
  "tradable": [
+  {
+   "name": "STL Networks Ltd",
+   "symbol": "STLNETWORK",
+   "time": "2026-12-23T14:16+05:30",
+   "text": "Receipt of Contract",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0d017b4d-2f02-48a9-b744-9d9f8c92dfea.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544395/",
+   "mis": 2.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Knowledge Marine & Engineering Works Ltd",
    "symbol": "KMEW",
@@ -40,5 +48,310 @@
    "why": "Not allowed for intraday on Zerodha"
   }
  ],
- "picks": null
+ "picks": {
+  "title": "Stocks to Watch Today: Ion Exchange, NBCC, Vedanta Aluminium, HG Infra Engg, Svatantra Microfin, Sillverton, Indo Tech Transformers, BEL in focus on 23 December",
+  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-nbcc-vedanta-aluminium-hg-infra-engg-svatantra-microfin-sillverton-indo-tech-transformers-bel-in-focus-on-23-december-14109718.html",
+  "published": null,
+  "found": "2026-12-23T14:35+05:30",
+  "mentioned": 29,
+  "items": [
+   {
+    "symbol": "IONEXCHANG",
+    "name": "Ion Exchange (India)",
+    "mis": 5.0,
+    "match": "ion exchange india",
+    "text": "Stocks in Focus on December 23: Ion Exchange India, NBCC, Vedanta Aluminium HG Infra Engineering, Svatantra Microfin, Sillverton, Indo Tech Transformers",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta",
+    "mis": 5.0,
+    "match": "vedanta",
+    "text": "Stocks in Focus on December 23: Ion Exchange India, NBCC, Vedanta Aluminium HG Infra Engineering, Svatantra Microfin, Sillverton, Indo Tech Transformers",
+    "news": [
+     {
+      "t": "Vedanta Aluminium Metal stock outlook bullish; CLSA sees 53% upside, expects Rs 3,400-cr buyback to boost EPS",
+      "u": "https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-metal-stock-outlook-bullish-clsa-sees-53-upside-expects-rs-3-400-cr-buyback-to-boost-eps-14109806.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India)",
+    "mis": 5.0,
+    "match": "NBCC",
+    "text": "Stocks in Focus on December 23: Ion Exchange India, NBCC, Vedanta Aluminium HG Infra Engineering, Svatantra Microfin, Sillverton, Indo Tech Transformers",
+    "news": [
+     {
+      "t": "NBCC share price gains nearly 3% on multiple project wins, MoU with Mizoram government",
+      "u": "https://www.moneycontrol.com/news/business/markets/nbcc-share-price-in-focus-on-multiple-project-wins-mou-with-mizoram-government-14109628.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro",
+    "mis": 5.0,
+    "match": "larsen and toubro",
+    "text": "Bharat Electronnics, Dr Reddy's Labs, Larsen and Toubro 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy S Laboratories",
+    "mis": 5.0,
+    "match": "dr reddy s laboratories",
+    "text": "Dr Reddy's Laboratories Dr Reddy's Laboratories has received a Post-Application Action Letter (PAAL) from the United States Food and Drug Administration (USFDA) in relation to its response to the pre-license inspection (PLI) observations at its biologics manufacturing facility in Bachupally, Hyderab",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "HUBTOWN",
+    "name": "Hubtown",
+    "mis": 5.0,
+    "match": "hubtown",
+    "text": "Ratnaveer Precision, Hubtown shares crash 20% for second day despite clarifying on ED action rumours",
+    "news": [
+     {
+      "t": "Ratnaveer Precision, Hubtown shares crash 20% for second day despite clarifying on ED action rumours",
+      "u": "https://www.moneycontrol.com/news/business/markets/ratnaveer-precision-hubtown-shares-crash-20-for-second-day-despite-clarifying-on-ed-action-rumours-14110038.html"
+     },
+     {
+      "t": "Momentum Stocks: Hubtown, Zenith Exports, Cura Tech decline up to 18% amid selling pressure",
+      "u": "https://www.moneycontrol.com/news/business/stocks/momentum-stocks-hubtown-zenith-exports-cura-tech-decline-up-to-18-amid-selling-pressure-14109770.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "WAAREEENER",
+    "name": "Waaree Energies",
+    "mis": 5.0,
+    "match": "waaree energies",
+    "text": "Waaree Energies shares jump over 2% as $38.35 million US tax credit windfall boosts cash flows",
+    "news": [
+     {
+      "t": "Waaree Energies shares jump over 2% as $38.35 million US tax credit windfall boosts cash flows",
+      "u": "https://www.moneycontrol.com/news/business/stocks/waaree-energies-shares-jump-over-2-as-38-35-million-us-tax-credit-windfall-boosts-cash-flows-14110017.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "ADANIPOWER",
+    "name": "Adani Power",
+    "mis": 5.0,
+    "match": "adani power",
+    "text": "Ion Exchange India has received an order worth Rs 199.2 crore from Adani Power for the design, engineering, supply, erection and commissioning of condensate polishing units for its seven upcoming projects. The projects are expected to be executed over a period of 32 months.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India",
+    "mis": 5.0,
+    "match": "bank of india",
+    "text": "Additionally, the company has secured five work orders worth Rs 206.7 crore from Navodaya Vidyalaya Samiti, HUDCO, Hindustan Aeronautics, the Ministry of External Affairs and the Reserve Bank of India (RBI).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics",
+    "mis": 5.0,
+    "match": "hindustan aeronautics",
+    "text": "Additionally, the company has secured five work orders worth Rs 206.7 crore from Navodaya Vidyalaya Samiti, HUDCO, Hindustan Aeronautics, the Ministry of External Affairs and the Reserve Bank of India (RBI).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "HUDCO",
+    "name": "Hsg & Urban Dev Corpn",
+    "mis": 5.0,
+    "match": "HUDCO",
+    "text": "Additionally, the company has secured five work orders worth Rs 206.7 crore from Navodaya Vidyalaya Samiti, HUDCO, Hindustan Aeronautics, the Ministry of External Affairs and the Reserve Bank of India (RBI).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "CUB",
+    "name": "City Union Bank",
+    "mis": 5.0,
+    "match": "city union bank",
+    "text": "City Union Bank City Union Bank has entered into a loan agreement with the International Finance Corporation (IFC), a member of the World Bank Group, to avail an additional loan of $60 million.",
+    "news": [
+     {
+      "t": "Buy City Union Bank; target of Rs 170: ICICI Securities",
+      "u": "https://www.moneycontrol.com/news/recommendations/buy-city-union-bank-targetrs-170-icici-securities_17531361.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics",
+    "mis": 5.0,
+    "match": "bharat electronics",
+    "text": "Bharat Electronics The Ministry of Defence has signed a contract worth Rs 400 crore with Bharat Electronics, Hyderabad, for the procurement of two Shakti Electronic Warfare systems for the Indian Navy.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "RUSTOMJEE",
+    "name": "Keystone Realtors",
+    "mis": 5.0,
+    "match": "keystone realtors",
+    "text": "Keystone Realtors Manish Randev has resigned as Project CEO at Keyblue Realtors, effective December 22.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "TVSELECT",
+    "name": "Tvs Electronics",
+    "mis": 5.0,
+    "match": "tvs electronics",
+    "text": "TVS Electronics The board of directors has appointed Rajat Kishore as the Chief Executive Officer (CEO) and key managerial personnel of the company, effective January 1, 2027.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "CANFINHOME",
+    "name": "Can Fin Homes",
+    "mis": 5.0,
+    "match": "can fin homes",
+    "text": "Can Fin Homes The board of directors has declared an interim dividend of Rs 8.50 per share for the financial year 2026-27 and fixed December 29 as the record date to determine shareholders eligible to receive the dividend.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "GABRIEL",
+    "name": "Gabriel India",
+    "mis": 5.0,
+    "match": "gabriel india",
+    "text": "Gabriel India The injured contract labourer who was undergoing treatment at a hospital following a fire incident at the company's Sanand plant has succumbed to the injuries.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BLS",
+    "name": "Bls Intl Servs",
+    "mis": 5.0,
+    "match": "BLS",
+    "text": "BLS International Services BLS International Services has announced that its board has approved raising up to Rs 975 crore through a preferential issue.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "DALBHARAT",
+    "name": "Dalmia Bharat",
+    "mis": 5.0,
+    "match": "dalmia bharat",
+    "text": "The proposed investors in the public category include TIMF Holdings, Singularity funds, Clarus Capital I, Capri Global Ventures, Winro Commercial (India) and Dalmia Bharat Refractories.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "MARUTI",
+    "name": "Maruti Suzuki India",
+    "mis": 5.0,
+    "match": "maruti suzuki india",
+    "text": "Maruti Suzuki India Maruti Suzuki India had reported a fire incident at the premises of one of its suppliers on December 12. There was no loss of life or injury to any person in the incident.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "SYRMA",
+    "name": "Syrma Sgs Technology",
+    "mis": 5.0,
+    "match": "syrma sgs technology",
+    "text": "Syrma SGS Technology SBI Mutual Fund picked up 44.03 lakh equity shares, representing 2.28 percent of paid-up equity capital, in Syrma SGS, for Rs 710.64 crore.",
+    "news": [
+     {
+      "t": "SBI Mutual Fund acquires 2.28% stake in Syrma SGS Technology",
+      "u": "https://www.moneycontrol.com/news/business/markets/sbi-mutual-fund-acquires-2-28-stake-in-syrma-sgs-technology-14109573.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "AMAGI",
+    "name": "Amagi Media Labs",
+    "mis": 5.0,
+    "match": "amagi media labs",
+    "text": "Amagi Media Labs Norwest Venture Partners X Mauritius sold 13.8 lakh shares in Amagi Media Labs for Rs 77.28 crore.",
+    "news": [
+     {
+      "t": "Norwest Venture Partners sells additional 0.62% stake in Amagi Media Labs for Rs 77.28 crore",
+      "u": "https://www.moneycontrol.com/news/business/markets/norwest-venture-partners-sells-additional-0-62-stake-in-amagi-media-labs-for-rs-77-28-crore-14109636.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch",
+    "mis": 5.0,
+    "match": "bosch",
+    "text": "Bosch Stock Trades Ex-Date for Income Distribution",
+    "news": [
+     {
+      "t": "Why did Bosch crash 95% today? Here’s how the auto ancillary stock adjusted for bonus and split",
+      "u": "https://www.moneycontrol.com/news/business/markets/why-did-bosch-crash-95-today-here-s-how-the-auto-ancillary-stock-adjusted-for-bonus-and-split-14109873.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "AMBUJACEM",
+    "name": "Ambuja Cements",
+    "mis": 5.0,
+    "match": "ambuja cements",
+    "text": "Ambuja Cements Bandhan Bank",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank",
+    "mis": 5.0,
+    "match": "bandhan bank",
+    "text": "Bandhan Bank Kaynes Technology India",
+    "news": [
+     {
+      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
+      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "MANAPPURAM",
+    "name": "Manappuram Finance",
+    "mis": 5.0,
+    "match": "manappuram finance",
+    "text": "Manappuram Finance SAIL",
+    "news": [
+     {
+      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
+      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "SAIL",
+    "name": "Steel Authority Of India",
+    "mis": 5.0,
+    "match": "SAIL",
+    "text": "SAIL",
+    "news": [],
+    "also": ""
+   }
+  ]
+ }
 }
