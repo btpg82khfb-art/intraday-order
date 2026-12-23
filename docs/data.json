@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T15:01+05:30",
+ "checked": "2026-12-23T15:52+05:30",
  "since": "2026-12-22T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -83,8 +83,8 @@
   "title": "Stocks to Watch Today: Ion Exchange, NBCC, Vedanta Aluminium, HG Infra Engg, Svatantra Microfin, Sillverton, Indo Tech Transformers, BEL in focus on 23 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-nbcc-vedanta-aluminium-hg-infra-engg-svatantra-microfin-sillverton-indo-tech-transformers-bel-in-focus-on-23-december-14109718.html",
   "published": null,
-  "found": "2026-12-23T15:01+05:30",
-  "mentioned": 28,
+  "found": "2026-12-23T15:52+05:30",
+  "mentioned": 30,
   "items": [
    {
     "symbol": "IONEXCHANG",
@@ -142,19 +142,29 @@
     "also": ""
    },
    {
-    "symbol": "HUBTOWN",
-    "name": "Hubtown",
+    "symbol": "JBMA",
+    "name": "Jbm Auto",
     "mis": 5.0,
-    "match": "hubtown",
-    "text": "Ratnaveer Precision, Hubtown shares crash 20% for second day despite clarifying on ED action rumours",
+    "match": "jbm auto",
+    "text": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to ...",
     "news": [
      {
-      "t": "Ratnaveer Precision, Hubtown shares crash 20% for second day despite clarifying on ED action rumours",
-      "u": "https://www.moneycontrol.com/news/business/markets/ratnaveer-precision-hubtown-shares-crash-20-for-second-day-despite-clarifying-on-ed-action-rumours-14110038.html"
-     },
+      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
+      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "OLECTRA",
+    "name": "Olectra Greentech",
+    "mis": 5.0,
+    "match": "olectra greentech",
+    "text": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to ...",
+    "news": [
      {
-      "t": "Momentum Stocks: Hubtown, Zenith Exports, Cura Tech decline up to 18% amid selling pressure",
-      "u": "https://www.moneycontrol.com/news/business/stocks/momentum-stocks-hubtown-zenith-exports-cura-tech-decline-up-to-18-amid-selling-pressure-14109770.html"
+      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
+      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
      }
     ],
     "also": ""
