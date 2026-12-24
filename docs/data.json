@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T07:20+05:30",
+ "checked": "2026-12-24T08:06+05:30",
  "since": "2026-12-23T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,8 +48,8 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T07:21+05:30",
-  "mentioned": 19,
+  "found": "2026-12-24T08:07+05:30",
+  "mentioned": 22,
   "items": [
    {
     "symbol": "CHALET",
@@ -133,6 +133,38 @@
      {
       "t": "Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahindra Logistics, IndusInd Bank and others",
       "u": "https://www.moneycontrol.com/news/buzzing-stocks/buzzing-stocks-wipro-reliance-psp-projects-bajaj-electricals-hero-motocorp-tcp-mahindra-logistics-indusind-bankothers_17530561.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "NHPC",
+    "name": "Nhpc",
+    "mis": 5.0,
+    "match": "NHPC",
+    "text": "NHPC NHPC has declared the commencement of commercial operations for the first 50 MW of capacity at its 600 MW solar PV station in Khavda, Gujarat.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors",
+    "mis": 5.0,
+    "match": "eicher motors",
+    "text": "Eicher Motors Royal Enfield's parent company, Eicher Motors, has made a strategic investment of up to Rs 43 crore to acquire a stake of up to 4.8 percent in WickedRide Adventure Services (Bounce).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "MOLDTKPAC",
+    "name": "Mold-Tek Packaging",
+    "mis": 5.0,
+    "match": "mold tek packaging",
+    "text": "Mold-Tek Packaging Amicorp Capital (Mauritius) sold 9.58 lakh shares in Mold-Tek Packaging for Rs 29.72 crore.",
+    "news": [
+     {
+      "t": "Mold-Tek Packaging Ltd: A niche packaging leader at an earnings inflection",
+      "u": "https://www.moneycontrol.com/news/business/moneycontrol-research/mold-tek-packaging-ltd-a-niche-packaging-leader-at-an-earnings-inflection-14109809.html"
      }
     ],
     "also": ""
