@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T14:56+05:30",
+ "checked": "2026-12-24T15:43+05:30",
  "since": "2026-12-23T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -119,7 +119,7 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T14:57+05:30",
+  "found": "2026-12-24T15:44+05:30",
   "mentioned": 23,
   "items": [
    {
@@ -182,6 +182,24 @@
     "also": ""
    },
    {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch",
+    "mis": 5.0,
+    "match": "bosch",
+    "text": "Bosch crashes 12% after hitting record high yesterday following split, bonus issue; why is the auto ...",
+    "news": [
+     {
+      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
+     },
+     {
+      "t": "Why did Bosch crash 95% today? Here’s how the auto ancillary stock adjusted for bonus and split",
+      "u": "https://www.moneycontrol.com/news/business/markets/why-did-bosch-crash-95-today-here-s-how-the-auto-ancillary-stock-adjusted-for-bonus-and-split-14109873.html"
+     }
+    ],
+    "also": ""
+   },
+   {
     "symbol": "BHARATFORG",
     "name": "Bharat Forge",
     "mis": 5.0,
@@ -191,24 +209,6 @@
      {
       "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
       "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "BOSCHLTD",
-    "name": "Bosch",
-    "mis": 5.0,
-    "match": "bosch",
-    "text": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
-    "news": [
-     {
-      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
-     },
-     {
-      "t": "Why did Bosch crash 95% today? Here’s how the auto ancillary stock adjusted for bonus and split",
-      "u": "https://www.moneycontrol.com/news/business/markets/why-did-bosch-crash-95-today-here-s-how-the-auto-ancillary-stock-adjusted-for-bonus-and-split-14109873.html"
      }
     ],
     "also": ""
