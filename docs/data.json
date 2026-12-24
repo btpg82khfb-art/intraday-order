@@ -1,8 +1,41 @@
 {
- "checked": "2026-12-24T12:08+05:30",
+ "checked": "2026-12-24T13:16+05:30",
  "since": "2026-12-23T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Aptech Ltd",
+   "symbol": "APTECHT",
+   "time": "2026-12-24T13:12+05:30",
+   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff3fbf7c-5cbb-4ad7-8b97-744689208c89.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/532475/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "SMC Global Securities Ltd",
+   "symbol": "SMCGLOBAL",
+   "time": "2026-12-24T12:58+05:30",
+   "text": "SEBI Adjudication Order",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a37d5b62-7e66-4b7b-9953-57cd044d61bf.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543263/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Pace Digitek Ltd",
+   "symbol": "PACEDIGITK",
+   "time": "2026-12-24T12:43+05:30",
+   "text": "Intimation of receipt of order.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4b3deaf0-01bc-4a8e-813d-63ee21f6abd6.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544550/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Greenpanel Industries Ltd",
    "symbol": "GREENPANEL",
@@ -57,8 +90,8 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T12:08+05:30",
-  "mentioned": 26,
+  "found": "2026-12-24T13:17+05:30",
+  "mentioned": 25,
   "items": [
    {
     "symbol": "CHALET",
@@ -75,7 +108,12 @@
     "mis": 5.0,
     "match": "coforge",
     "text": "Stocks in Focus on December 24: Coforge, Chalet Hotels, TVS Motor Company Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
-    "news": [],
+    "news": [
+     {
+      "t": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html"
+     }
+    ],
     "also": ""
    },
    {
@@ -93,12 +131,7 @@
     "mis": 5.0,
     "match": "bharat electronics",
     "text": "Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
-    "news": [
-     {
-      "t": "Stocks to Watch Today: Ion Exchange, NBCC, Vedanta Aluminium, HG Infra Engg, Svatantra Microfin, Sillverton, Indo Tech Transformers, BEL in focus on 23 December",
-      "u": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-nbcc-vedanta-aluminium-hg-infra-engg-svatantra-microfin-sillverton-indo-tech-transformers-bel-in-focus-on-23-december-14109718.html"
-     }
-    ],
+    "news": [],
     "also": ""
    },
    {
@@ -120,56 +153,61 @@
     "also": ""
    },
    {
-    "symbol": "AGIIL",
-    "name": "Agi Infra",
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge",
     "mis": 5.0,
-    "match": "agi infra",
-    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "HUBTOWN",
-    "name": "Hubtown",
-    "mis": 5.0,
-    "match": "hubtown",
-    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
+    "match": "bharat forge",
+    "text": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
     "news": [
      {
-      "t": "Momentum Stocks: Hubtown, Zenith Exports, Cura Tech decline up to 18% amid selling pressure",
-      "u": "https://www.moneycontrol.com/news/business/stocks/momentum-stocks-hubtown-zenith-exports-cura-tech-decline-up-to-18-amid-selling-pressure-14109770.html"
+      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "MARSONS",
-    "name": "Marsons",
+    "symbol": "BOSCHLTD",
+    "name": "Bosch",
     "mis": 5.0,
-    "match": "marsons",
-    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "AGI",
-    "name": "Agi Greenpac",
-    "mis": 5.0,
-    "match": "AGI",
-    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "MOBIKWIK",
-    "name": "One Mobikwik Systems",
-    "mis": 5.0,
-    "match": "one mobikwik systems",
-    "text": "Momentum Stocks: Shalimar Paints, Sambhaav Media, One Mobikwik Systems down up to 11% on selling pre...",
+    "match": "bosch",
+    "text": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
     "news": [
      {
-      "t": "Momentum Stocks: Shalimar Paints, Sambhaav Media, One Mobikwik Systems down up to 11% on selling pressure",
-      "u": "https://www.moneycontrol.com/news/business/markets/momentum-stocks-shalimar-paints-sambhaav-media-one-mobikwik-systems-down-up-to-11-on-selling-pressure-14110525.html"
+      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
+     },
+     {
+      "t": "Sensex Today | Stock Market Live: Nifty at 25,300, Sensex falls 600 pts; GMDC, Bosch, Paytm most active",
+      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-24-12-2026-alpha-liveblog-14110502.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra",
+    "mis": 5.0,
+    "match": "M&M",
+    "text": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
+    "news": [
+     {
+      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra",
+    "mis": 5.0,
+    "match": "tech mahindra",
+    "text": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tec...",
+    "news": [
+     {
+      "t": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html"
      }
     ],
     "also": ""
