@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T11:22+05:30",
+ "checked": "2026-12-24T12:08+05:30",
  "since": "2026-12-23T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -16,6 +16,15 @@
   }
  ],
  "excluded": [
+  {
+   "name": "Bondada Engineering Ltd",
+   "symbol": "BONDADA",
+   "time": "2026-12-24T11:31+05:30",
+   "text": "Intimation of receipt of work order",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18948150-a890-4baf-81e9-5b51f4caa5d4.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543971/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
   {
    "name": "ARCL Organics Ltd",
    "symbol": "ARCL",
@@ -48,8 +57,8 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T11:23+05:30",
-  "mentioned": 21,
+  "found": "2026-12-24T12:08+05:30",
+  "mentioned": 26,
   "items": [
    {
     "symbol": "CHALET",
@@ -107,6 +116,47 @@
     "mis": 5.0,
     "match": "keystone realtors",
     "text": "Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "AGIIL",
+    "name": "Agi Infra",
+    "mis": 5.0,
+    "match": "agi infra",
+    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "HUBTOWN",
+    "name": "Hubtown",
+    "mis": 5.0,
+    "match": "hubtown",
+    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
+    "news": [
+     {
+      "t": "Momentum Stocks: Hubtown, Zenith Exports, Cura Tech decline up to 18% amid selling pressure",
+      "u": "https://www.moneycontrol.com/news/business/stocks/momentum-stocks-hubtown-zenith-exports-cura-tech-decline-up-to-18-amid-selling-pressure-14109770.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "MARSONS",
+    "name": "Marsons",
+    "mis": 5.0,
+    "match": "marsons",
+    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "AGI",
+    "name": "Agi Greenpac",
+    "mis": 5.0,
+    "match": "AGI",
+    "text": "Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third straight day;...",
     "news": [],
     "also": ""
    },
