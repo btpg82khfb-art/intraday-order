@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T09:47+05:30",
+ "checked": "2026-12-24T10:36+05:30",
  "since": "2026-12-23T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,8 +48,8 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T09:47+05:30",
-  "mentioned": 22,
+  "found": "2026-12-24T10:37+05:30",
+  "mentioned": 19,
   "items": [
    {
     "symbol": "CHALET",
@@ -108,33 +108,6 @@
     "match": "keystone realtors",
     "text": "Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
     "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "TECHM",
-    "name": "Tech Mahindra",
-    "mis": 5.0,
-    "match": "tech mahindra",
-    "text": "Nifty IT falls 1.5% for second straight session; Tech Mahindra, HCL Tech, Wipro lead losses – Why ...",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "WIPRO",
-    "name": "Wipro",
-    "mis": 5.0,
-    "match": "wipro",
-    "text": "Nifty IT falls 1.5% for second straight session; Tech Mahindra, HCL Tech, Wipro lead losses – Why ...",
-    "news": [
-     {
-      "t": "Reduce Wipro; target of Rs 410: ICICI Securities",
-      "u": "https://www.moneycontrol.com/news/recommendations/reduce-wipro-targetrs-410-icici-securities_17531461.html"
-     },
-     {
-      "t": "Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahindra Logistics, IndusInd Bank and others",
-      "u": "https://www.moneycontrol.com/news/buzzing-stocks/buzzing-stocks-wipro-reliance-psp-projects-bajaj-electricals-hero-motocorp-tcp-mahindra-logistics-indusind-bankothers_17530561.html"
-     }
-    ],
     "also": ""
    },
    {
