@@ -1,8 +1,19 @@
 {
- "checked": "2026-12-24T15:43+05:30",
+ "checked": "2026-12-24T16:30+05:30",
  "since": "2026-12-23T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "RailTel Corporation of India Ltd",
+   "symbol": "RAILTEL",
+   "time": "2026-12-24T15:59+05:30",
+   "text": "New Order Received",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a84ccb-fdd4-471c-a56d-857268830629.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543265/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "ZF Commercial Vehicle Control Systems India Ltd",
    "symbol": "ZFCVINDIA",
@@ -119,7 +130,7 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T15:44+05:30",
+  "found": "2026-12-24T16:30+05:30",
   "mentioned": 23,
   "items": [
    {
