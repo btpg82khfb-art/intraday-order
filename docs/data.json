@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T13:16+05:30",
+ "checked": "2026-12-24T14:08+05:30",
  "since": "2026-12-23T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -50,6 +50,24 @@
  ],
  "excluded": [
   {
+   "name": "Qualitek Labs Ltd",
+   "symbol": "QLL",
+   "time": "2026-12-24T13:34+05:30",
+   "text": "Receipt of Letter of Award by Interstellar Testing Centre Pvt Ltd, a Wholly owned subsidiary of Qualitek Labs Ltd from Food and Drug Administration, Govt. of J&K.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/569fbe84-fd22-40be-bd41-87f9f3a74e0d.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544091/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
+   "name": "Qualitek Labs Ltd",
+   "symbol": "QLL",
+   "time": "2026-12-24T13:30+05:30",
+   "text": "Receipt of Letter of Intent by Qualitek Labs Limited from JSW Utkal Steel Ltd",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb2ac178-ce70-4ba3-8d1f-25403ab8af53.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544091/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
    "name": "Bondada Engineering Ltd",
    "symbol": "BONDADA",
    "time": "2026-12-24T11:31+05:30",
@@ -90,8 +108,8 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T13:17+05:30",
-  "mentioned": 25,
+  "found": "2026-12-24T14:09+05:30",
+  "mentioned": 23,
   "items": [
    {
     "symbol": "CHALET",
@@ -178,8 +196,8 @@
       "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
      },
      {
-      "t": "Sensex Today | Stock Market Live: Nifty at 25,300, Sensex falls 600 pts; GMDC, Bosch, Paytm most active",
-      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-24-12-2026-alpha-liveblog-14110502.html"
+      "t": "Why did Bosch crash 95% today? Here’s how the auto ancillary stock adjusted for bonus and split",
+      "u": "https://www.moneycontrol.com/news/business/markets/why-did-bosch-crash-95-today-here-s-how-the-auto-ancillary-stock-adjusted-for-bonus-and-split-14109873.html"
      }
     ],
     "also": ""
@@ -194,20 +212,6 @@
      {
       "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
       "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "TECHM",
-    "name": "Tech Mahindra",
-    "mis": 5.0,
-    "match": "tech mahindra",
-    "text": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tec...",
-    "news": [
-     {
-      "t": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html"
      }
     ],
     "also": ""
