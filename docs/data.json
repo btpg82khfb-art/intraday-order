@@ -1,9 +1,7 @@
 {
- "checked": "2026-12-25T08:53+05:30",
+ "checked": "2026-12-25T09:49+05:30",
  "since": "2026-12-24T15:30+05:30",
- "errors": [
-  "Moneycontrol news: nothing could be read (rss latestnews: not well-formed (invalid token): line 6, column 305; rss buzzingstocks: not well-formed (invalid token): line 6, column 305)"
- ],
+ "errors": [],
  "tradable": [
   {
    "name": "Updater Services Ltd",
@@ -85,8 +83,8 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-25T08:03+05:30",
-  "mentioned": 12,
+  "found": "2026-12-25T09:49+05:30",
+  "mentioned": 21,
   "items": [
    {
     "symbol": "CHALET",
@@ -103,7 +101,12 @@
     "mis": 5.0,
     "match": "coforge",
     "text": "Stocks in Focus on December 24: Coforge, Chalet Hotels, TVS Motor Company Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
-    "news": [],
+    "news": [
+     {
+      "t": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html"
+     }
+    ],
     "also": ""
    },
    {
@@ -140,6 +143,93 @@
     "match": "keystone realtors",
     "text": "Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
     "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "SUNCLAY",
+    "name": "Sundaram Clayton",
+    "mis": 5.0,
+    "match": "sundaram clayton",
+    "text": "Anandakrishnan resigns from Sundaram Clayton board amid TVS family dispute Railway PSU stock: RVNL announces interim dividend, sets December 31 as record date",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam",
+    "mis": 5.0,
+    "match": "RVNL",
+    "text": "Railway PSU stock: RVNL announces interim dividend, sets December 31 as record date",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "NHPC",
+    "name": "Nhpc",
+    "mis": 5.0,
+    "match": "NHPC",
+    "text": "NHPC NHPC has declared the commencement of commercial operations for the first 50 MW of capacity at its 600 MW solar PV station in Khavda, Gujarat.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors",
+    "mis": 5.0,
+    "match": "eicher motors",
+    "text": "Eicher Motors Royal Enfield's parent company, Eicher Motors, has made a strategic investment of up to Rs 43 crore to acquire a stake of up to 4.8 percent in WickedRide Adventure Services (Bounce).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "MOLDTKPAC",
+    "name": "Mold-Tek Packaging",
+    "mis": 5.0,
+    "match": "mold tek packaging",
+    "text": "Mold-Tek Packaging Amicorp Capital (Mauritius) sold 9.58 lakh shares in Mold-Tek Packaging for Rs 29.72 crore.",
+    "news": [
+     {
+      "t": "Mold-Tek Packaging Ltd: A niche packaging leader at an earnings inflection",
+      "u": "https://www.moneycontrol.com/news/business/moneycontrol-research/mold-tek-packaging-ltd-a-niche-packaging-leader-at-an-earnings-inflection-14109809.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "AMBUJACEM",
+    "name": "Ambuja Cements",
+    "mis": 5.0,
+    "match": "ambuja cements",
+    "text": "Ambuja Cements Bandhan Bank",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank",
+    "mis": 5.0,
+    "match": "bandhan bank",
+    "text": "Bandhan Bank Kaynes Technology India",
+    "news": [
+     {
+      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
+      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "MANAPPURAM",
+    "name": "Manappuram Finance",
+    "mis": 5.0,
+    "match": "manappuram finance",
+    "text": "Manappuram Finance",
+    "news": [
+     {
+      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
+      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
+     }
+    ],
     "also": ""
    }
   ]
