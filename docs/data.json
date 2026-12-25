@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T15:04+05:30",
+ "checked": "2026-12-25T15:50+05:30",
  "since": "2026-12-24T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -61,6 +61,15 @@
  ],
  "excluded": [
   {
+   "name": "Admach Systems Ltd",
+   "symbol": "ADMACH",
+   "time": "2026-12-25T15:41+05:30",
+   "text": "Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/854dbfa9-f662-4d6d-8a6a-9f22efa3c6f7.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544669/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
    "name": "Artefact Projects Ltd",
    "symbol": "ARTEFACT",
    "time": "2026-12-25T13:08+05:30",
@@ -92,7 +101,7 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-25T15:04+05:30",
+  "found": "2026-12-25T15:50+05:30",
   "mentioned": 21,
   "items": [
    {
