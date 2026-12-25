@@ -1,8 +1,52 @@
 {
- "checked": "2026-12-24T16:30+05:30",
- "since": "2026-12-23T15:30+05:30",
+ "checked": "2026-12-25T07:19+05:30",
+ "since": "2026-12-24T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Updater Services Ltd",
+   "symbol": "UDS",
+   "time": "2026-12-24T20:41+05:30",
+   "text": "Announcement under Regulation 30 (LODR) - Receipt of order.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/faf96073-5032-43fc-9821-d967a367d294.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543996/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "VIP Industries Ltd-$",
+   "symbol": "VIPIND",
+   "time": "2026-12-24T18:38+05:30",
+   "text": "Please find attached Intimation.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1104a67f-819e-4392-b462-211c07199760.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/507880/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Krystal Integrated Services Ltd",
+   "symbol": "KRYSTAL",
+   "time": "2026-12-24T17:54+05:30",
+   "text": "Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6831d682-e9ea-422f-9344-a3f91f69bde1.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544149/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Aarti Industries Ltd",
+   "symbol": "AARTIIND",
+   "time": "2026-12-24T17:21+05:30",
+   "text": "Disclosure under Regulation 30(13) of the Securities and Exchange Board of India (LODR) Regulations, 2015 is attached.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ca38857-635a-4a07-a483-a82923588a08.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/524208/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "RailTel Corporation of India Ltd",
    "symbol": "RAILTEL",
@@ -13,116 +57,25 @@
    "mis": 5.0,
    "news": [],
    "also": ""
-  },
-  {
-   "name": "ZF Commercial Vehicle Control Systems India Ltd",
-   "symbol": "ZFCVINDIA",
-   "time": "2026-12-24T14:30+05:30",
-   "text": "Favourable order received from the Office of the Commissioner (Appeals)",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e8c65633-76e5-49da-a3b7-7b6fd492a26c.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/533023/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Aptech Ltd",
-   "symbol": "APTECHT",
-   "time": "2026-12-24T13:12+05:30",
-   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff3fbf7c-5cbb-4ad7-8b97-744689208c89.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/532475/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "SMC Global Securities Ltd",
-   "symbol": "SMCGLOBAL",
-   "time": "2026-12-24T12:58+05:30",
-   "text": "SEBI Adjudication Order",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a37d5b62-7e66-4b7b-9953-57cd044d61bf.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543263/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Pace Digitek Ltd",
-   "symbol": "PACEDIGITK",
-   "time": "2026-12-24T12:43+05:30",
-   "text": "Intimation of receipt of order.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4b3deaf0-01bc-4a8e-813d-63ee21f6abd6.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544550/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Greenpanel Industries Ltd",
-   "symbol": "GREENPANEL",
-   "time": "2026-12-23T16:05+05:30",
-   "text": "Greenpanel Industries Ltd. informed the exchange about receipt of the Assessment order from the Income Tax Department.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7b25929-8f52-4e07-aa61-40908ceef583.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/542857/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
   }
  ],
  "excluded": [
   {
-   "name": "Qualitek Labs Ltd",
-   "symbol": "QLL",
-   "time": "2026-12-24T13:34+05:30",
-   "text": "Receipt of Letter of Award by Interstellar Testing Centre Pvt Ltd, a Wholly owned subsidiary of Qualitek Labs Ltd from Food and Drug Administration, Govt. of J&K.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/569fbe84-fd22-40be-bd41-87f9f3a74e0d.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544091/",
+   "name": "Sillverton Industries Ltd",
+   "symbol": "SILLVERTON",
+   "time": "2026-12-24T20:09+05:30",
+   "text": "This is to inform you that the Company has made a writ petition before the Hon''ble Delhi High Court against the debarment of the Company by the National Council of Education Research and Training and Othr. The relevant disclosure in this regard was given in the Prospectus dated December 21, 2026 filed with the ROC and",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bb26ad22-5b81-4a94-a754-b695a4094d16.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/545078/",
    "why": "Not allowed for intraday on Zerodha"
   },
   {
-   "name": "Qualitek Labs Ltd",
-   "symbol": "QLL",
-   "time": "2026-12-24T13:30+05:30",
-   "text": "Receipt of Letter of Intent by Qualitek Labs Limited from JSW Utkal Steel Ltd",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb2ac178-ce70-4ba3-8d1f-25403ab8af53.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544091/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Bondada Engineering Ltd",
-   "symbol": "BONDADA",
-   "time": "2026-12-24T11:31+05:30",
-   "text": "Intimation of receipt of work order",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18948150-a890-4baf-81e9-5b51f4caa5d4.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543971/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "ARCL Organics Ltd",
-   "symbol": "ARCL",
-   "time": "2026-12-23T20:42+05:30",
-   "text": "Receipt of the final order dated 22.12.2026 from the Hon''ble High Court at Calcutta regarding disposal of the Tara Properties Litigation.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/87ede465-524e-4764-8244-f7454b1098f1.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543993/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Cranex Ltd",
-   "symbol": "CRANEX",
-   "time": "2026-12-23T17:23+05:30",
-   "text": "Enclosed herewith is the Intimation of regarding the receipt of Letter of Awards (LOAs) and Purchase Order (PO) for new order valued at approximatively Rs. 6,80,59,220/- for manufacturing and supply of EOT Cranes.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9d589aaf-bf2a-4429-8aea-75c88dc35f52.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/522001/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Bansal Roofing Products Ltd",
-   "symbol": "BRPL",
-   "time": "2026-12-23T16:37+05:30",
-   "text": "Intimation for Award of Receipt of Order under Regulation 30 of SEBI (LODR), 2015.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e80214c0-1000-45e9-a84c-80e526933a9a.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/538546/",
+   "name": "Sharika Enterprises Ltd",
+   "symbol": "SHARIKA",
+   "time": "2026-12-24T17:48+05:30",
+   "text": "Intimation of Receipt of Order from Punjab Energy Developement Agency (PEDA)",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ee9278f9-80d7-470b-ac8e-53afe2a99639.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/540786/",
    "why": "Not allowed for intraday on Zerodha"
   }
  ],
@@ -130,8 +83,8 @@
   "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
   "published": null,
-  "found": "2026-12-24T16:30+05:30",
-  "mentioned": 23,
+  "found": "2026-12-25T07:19+05:30",
+  "mentioned": 21,
   "items": [
    {
     "symbol": "CHALET",
@@ -193,49 +146,21 @@
     "also": ""
    },
    {
-    "symbol": "BOSCHLTD",
-    "name": "Bosch",
+    "symbol": "SUNCLAY",
+    "name": "Sundaram Clayton",
     "mis": 5.0,
-    "match": "bosch",
-    "text": "Bosch crashes 12% after hitting record high yesterday following split, bonus issue; why is the auto ...",
-    "news": [
-     {
-      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
-     },
-     {
-      "t": "Why did Bosch crash 95% today? Here’s how the auto ancillary stock adjusted for bonus and split",
-      "u": "https://www.moneycontrol.com/news/business/markets/why-did-bosch-crash-95-today-here-s-how-the-auto-ancillary-stock-adjusted-for-bonus-and-split-14109873.html"
-     }
-    ],
+    "match": "sundaram clayton",
+    "text": "Anandakrishnan resigns from Sundaram Clayton board amid TVS family dispute Railway PSU stock: RVNL announces interim dividend, sets December 31 as record date",
+    "news": [],
     "also": ""
    },
    {
-    "symbol": "BHARATFORG",
-    "name": "Bharat Forge",
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam",
     "mis": 5.0,
-    "match": "bharat forge",
-    "text": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
-    "news": [
-     {
-      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "M&M",
-    "name": "Mahindra & Mahindra",
-    "mis": 5.0,
-    "match": "M&M",
-    "text": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
-    "news": [
-     {
-      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
-     }
-    ],
+    "match": "RVNL",
+    "text": "Railway PSU stock: RVNL announces interim dividend, sets December 31 as record date",
+    "news": [],
     "also": ""
    },
    {
