@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T13:26+05:30",
+ "checked": "2026-12-28T14:21+05:30",
  "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,8 +48,8 @@
   "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-28T13:26+05:30",
-  "mentioned": 30,
+  "found": "2026-12-28T14:21+05:30",
+  "mentioned": 29,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -84,10 +84,6 @@
      {
       "t": "Accumulate Infosys; target of Rs 1531: KR Choksey",
       "u": "https://www.moneycontrol.com/news/recommendations/accumulate-infosys-targetrs-1531-kr-choksey_17531411.html"
-     },
-     {
-      "t": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January",
-      "u": "https://www.moneycontrol.com/news/business/information-technology/infosys-may-give-average-salary-hikes-of-4-6-across-job-levels-pay-arrears-in-january-14112278.html"
      }
     ],
     "also": ""
@@ -135,24 +131,6 @@
     "match": "HCC",
     "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
     "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "AXISBANK",
-    "name": "Axis Bank",
-    "mis": 5.0,
-    "match": "axis bank",
-    "text": "Axis Bank shares under pressure after cybersecurity incident disclosure; lender says ‘no impact on...",
-    "news": [
-     {
-      "t": "Axis Bank Cyber Attack",
-      "u": "https://www.moneycontrol.com/news/business/banks/8-banks-in-14-days-what-s-behind-the-string-of-cyber-incidents-at-axis-bank-kotak-and-others-14112310.html"
-     },
-     {
-      "t": "Cyberattacks hit SBI, Axis Bank and other lenders: 7 precautions to protect your money",
-      "u": "https://www.moneycontrol.com/news/business/personal-finance/cyberattacks-hit-sbi-axis-bank-and-other-lenders-is-your-bank-account-safe-7-precautions-to-protect-your-money-14112357.html"
-     }
-    ],
     "also": ""
    },
    {
