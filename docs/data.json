@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T11:07+05:30",
+ "checked": "2026-12-28T11:59+05:30",
  "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,7 +48,7 @@
   "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-28T11:07+05:30",
+  "found": "2026-12-28T11:59+05:30",
   "mentioned": 29,
   "items": [
    {
@@ -84,6 +84,10 @@
      {
       "t": "Accumulate Infosys; target of Rs 1531: KR Choksey",
       "u": "https://www.moneycontrol.com/news/recommendations/accumulate-infosys-targetrs-1531-kr-choksey_17531411.html"
+     },
+     {
+      "t": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January",
+      "u": "https://www.moneycontrol.com/news/business/information-technology/infosys-may-give-average-salary-hikes-of-4-6-across-job-levels-pay-arrears-in-january-14112278.html"
      }
     ],
     "also": ""
@@ -134,33 +138,29 @@
     "also": ""
    },
    {
-    "symbol": "YESBANK",
-    "name": "Yes Bank",
+    "symbol": "OLECTRA",
+    "name": "Olectra Greentech",
     "mis": 5.0,
-    "match": "yes bank",
-    "text": "Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking servi...",
+    "match": "olectra greentech",
+    "text": "Olectra Greentech shares rally 8.5% after bagging Rs 800 crore order to supply 700 electric buses to...",
     "news": [
      {
-      "t": "Japan's SMFG confirms it is considering raising Yes Bank stake amid takeover reports",
-      "u": "https://www.moneycontrol.com/news/business/banks/japan-s-smfg-confirms-it-is-considering-raising-yes-bank-stake-amid-takeover-reports-14112264.html"
+      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
+      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "BANKINDIA",
-    "name": "Bank Of India",
+    "symbol": "YESBANK",
+    "name": "Yes Bank",
     "mis": 5.0,
-    "match": "bank of india",
-    "text": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking servi...",
+    "match": "yes bank",
+    "text": "Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender Mehta Hitech Industries Q2 (Consolidated YoY)",
     "news": [
      {
-      "t": "Bank of India Shares",
-      "u": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-5-after-cybersecurity-incident-psu-lender-suspends-digital-banking-services-14112203.html"
-     },
-     {
-      "t": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?",
-      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html"
+      "t": "Japan's SMFG confirms it is considering raising Yes Bank stake amid takeover reports",
+      "u": "https://www.moneycontrol.com/news/business/banks/japan-s-smfg-confirms-it-is-considering-raising-yes-bank-stake-amid-takeover-reports-14112264.html"
      }
     ],
     "also": ""
@@ -220,6 +220,24 @@
     "also": ""
    },
    {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India",
+    "mis": 5.0,
+    "match": "bank of india",
+    "text": "Bank of India Bank of India said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA), with the credentials of a few customers suspected to have been compromised.",
+    "news": [
+     {
+      "t": "Bank of India Shares",
+      "u": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-5-after-cybersecurity-incident-psu-lender-suspends-digital-banking-services-14112203.html"
+     },
+     {
+      "t": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?",
+      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html"
+     }
+    ],
+    "also": ""
+   },
+   {
     "symbol": "CSBBANK",
     "name": "Csb Bank",
     "mis": 5.0,
@@ -235,20 +253,6 @@
     "match": "karur vysya bank",
     "text": "Karur Vysya Bank Karur Vysya Bank detected a suspected security incident affecting its mobile banking application, KVB DLite, originating from a few suspicious IP addresses.",
     "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "OLECTRA",
-    "name": "Olectra Greentech",
-    "mis": 5.0,
-    "match": "olectra greentech",
-    "text": "Olectra Greentech Olectra Greentech said Evey Trans has received a Letter of Award (LoA) from Bengaluru Metropolitan Transport Corporation (BMTC) for the supply, operation and maintenance of 700 electric buses for intra-city operations.",
-    "news": [
-     {
-      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
-      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
-     }
-    ],
     "also": ""
    },
    {
