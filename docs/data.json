@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T15:15+05:30",
+ "checked": "2026-12-28T16:03+05:30",
  "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -16,6 +16,15 @@
   }
  ],
  "excluded": [
+  {
+   "name": "Power and Instrumentation (Gujarat) Ltd",
+   "symbol": "PIGL",
+   "time": "2026-12-28T15:57+05:30",
+   "text": "Order bagged Announcement",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6504b938-b001-44aa-a8e4-57f3f07313c4.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543912/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
   {
    "name": "RMC Switchgears Ltd",
    "symbol": "RMC",
@@ -48,8 +57,8 @@
   "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-28T15:15+05:30",
-  "mentioned": 29,
+  "found": "2026-12-28T16:03+05:30",
+  "mentioned": 30,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -130,6 +139,15 @@
     "mis": 5.0,
     "match": "HCC",
     "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "HUBTOWN",
+    "name": "Hubtown",
+    "mis": 5.0,
+    "match": "hubtown",
+    "text": "Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in f...",
     "news": [],
     "also": ""
    },
