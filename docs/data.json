@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T10:01+05:30",
+ "checked": "2026-12-28T11:07+05:30",
  "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,8 +48,8 @@
   "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-28T10:02+05:30",
-  "mentioned": 30,
+  "found": "2026-12-28T11:07+05:30",
+  "mentioned": 29,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -107,6 +107,10 @@
      {
       "t": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
       "u": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html"
+     },
+     {
+      "t": "Cyient DLM shares crash 20% to hit lower circuit after guidance cut; analysts see further downside",
+      "u": "https://www.moneycontrol.com/news/business/markets/cyient-dlm-shares-crash-20-to-hit-lower-circuit-after-guidance-cut-analysts-see-further-downside-14112237.html"
      }
     ],
     "also": ""
@@ -130,12 +134,35 @@
     "also": ""
    },
    {
-    "symbol": "RVNL",
-    "name": "Rail Vikas Nigam",
+    "symbol": "YESBANK",
+    "name": "Yes Bank",
     "mis": 5.0,
-    "match": "RVNL",
-    "text": "Railway PSU stock: RVNL announces interim dividend, sets December 31 as record date",
-    "news": [],
+    "match": "yes bank",
+    "text": "Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking servi...",
+    "news": [
+     {
+      "t": "Japan's SMFG confirms it is considering raising Yes Bank stake amid takeover reports",
+      "u": "https://www.moneycontrol.com/news/business/banks/japan-s-smfg-confirms-it-is-considering-raising-yes-bank-stake-amid-takeover-reports-14112264.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India",
+    "mis": 5.0,
+    "match": "bank of india",
+    "text": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking servi...",
+    "news": [
+     {
+      "t": "Bank of India Shares",
+      "u": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-5-after-cybersecurity-incident-psu-lender-suspends-digital-banking-services-14112203.html"
+     },
+     {
+      "t": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?",
+      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html"
+     }
+    ],
     "also": ""
    },
    {
@@ -193,20 +220,6 @@
     "also": ""
    },
    {
-    "symbol": "BANKINDIA",
-    "name": "Bank Of India",
-    "mis": 5.0,
-    "match": "bank of india",
-    "text": "Bank of India Bank of India said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA), with the credentials of a few customers suspected to have been compromised.",
-    "news": [
-     {
-      "t": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?",
-      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html"
-     }
-    ],
-    "also": ""
-   },
-   {
     "symbol": "CSBBANK",
     "name": "Csb Bank",
     "mis": 5.0,
@@ -221,15 +234,6 @@
     "mis": 5.0,
     "match": "karur vysya bank",
     "text": "Karur Vysya Bank Karur Vysya Bank detected a suspected security incident affecting its mobile banking application, KVB DLite, originating from a few suspicious IP addresses.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "YESBANK",
-    "name": "Yes Bank",
-    "mis": 5.0,
-    "match": "yes bank",
-    "text": "YES Bank The Board of Directors of YES Bank will meet on December 30 to consider a proposal to raise funds through the issuance of equity shares or equity-linked instruments.",
     "news": [],
     "also": ""
    },
