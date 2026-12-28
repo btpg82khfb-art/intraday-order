@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T07:24+05:30",
+ "checked": "2026-12-28T08:08+05:30",
  "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,8 +48,8 @@
   "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-28T07:24+05:30",
-  "mentioned": 18,
+  "found": "2026-12-28T08:08+05:30",
+  "mentioned": 30,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -171,6 +171,101 @@
     "mis": 5.0,
     "match": "ircon international",
     "text": "HCC has secured a Rs 234.07 crore contract from IRCON International for slope protection and associated infrastructure works at Melli Yard in West Bengal, under Package II of the Sivok-Rangpo new broad-gauge railway line project.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "DEVYANI",
+    "name": "Devyani International",
+    "mis": 5.0,
+    "match": "devyani international",
+    "text": "Devyani International Anupam Kumar has resigned as the Chief Financial Officer and Key Managerial Personnel of Devyani International, effective January 8, 2027.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "SBILIFE",
+    "name": "Sbi Life Insurance Co",
+    "mis": 5.0,
+    "match": "sbi life insurance",
+    "text": "SBI Life Insurance Company SBI Life Insurance Company has reported a suspected security incident affecting one of its internet-facing applications, in which an unusually high volume of requests was detected originating from a few IP addresses.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India",
+    "mis": 5.0,
+    "match": "bank of india",
+    "text": "Bank of India Bank of India said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA), with the credentials of a few customers suspected to have been compromised.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "CSBBANK",
+    "name": "Csb Bank",
+    "mis": 5.0,
+    "match": "csb bank",
+    "text": "CSB Bank CSB Bank has detected unauthorised transactions in certain customer accounts. Based on the bank's assessment, these transactions are suspected to have resulted from a cyber incident.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "KARURVYSYA",
+    "name": "Karur Vysya Bank",
+    "mis": 5.0,
+    "match": "karur vysya bank",
+    "text": "Karur Vysya Bank Karur Vysya Bank detected a suspected security incident affecting its mobile banking application, KVB DLite, originating from a few suspicious IP addresses.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank",
+    "mis": 5.0,
+    "match": "yes bank",
+    "text": "YES Bank The Board of Directors of YES Bank will meet on December 30 to consider a proposal to raise funds through the issuance of equity shares or equity-linked instruments.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "OLECTRA",
+    "name": "Olectra Greentech",
+    "mis": 5.0,
+    "match": "olectra greentech",
+    "text": "Olectra Greentech Olectra Greentech said Evey Trans has received a Letter of Award (LoA) from Bengaluru Metropolitan Transport Corporation (BMTC) for the supply, operation and maintenance of 700 electric buses for intra-city operations.",
+    "news": [
+     {
+      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
+      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "JKCEMENT",
+    "name": "Jk Cement",
+    "mis": 5.0,
+    "match": "jk cement",
+    "text": "JK Cement JK Cement has been declared the preferred bidder for the mining lease of the New Umrangso Limestone Block, spread over an area of 31 hectares in Umrangso, Assam.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "KIRLOSIND",
+    "name": "Kirloskar Industries",
+    "mis": 5.0,
+    "match": "kirloskar industries",
+    "text": "Kirloskar Industries Kirloskar Industries' subsidiary, Kirloskar Ferrous Industries, will temporarily suspend operations at its Hiriyur plant in Karnataka for approximately five months, effective December 26, to undertake capital repairs.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "MHRIL",
+    "name": "Mahindra Holidays",
+    "mis": 5.0,
+    "match": "mahindra holidays",
+    "text": "Mahindra Holidays & Resorts India Mahindra Holidays & Resorts India has received an assessment order from the Income Tax Department for Assessment Year (AY) 2023-24.",
     "news": [],
     "also": ""
    },
