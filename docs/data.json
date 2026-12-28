@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T16:03+05:30",
+ "checked": "2026-12-28T16:52+05:30",
  "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -16,6 +16,15 @@
   }
  ],
  "excluded": [
+  {
+   "name": "Icon Facilitators Ltd",
+   "symbol": "ICON",
+   "time": "2026-12-28T16:14+05:30",
+   "text": "Intimation of Receipt of Order for Electro Mechanical Manpower Services",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84781043-3783-4efb-ac89-34b7eb7fd3aa.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544426/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
   {
    "name": "Power and Instrumentation (Gujarat) Ltd",
    "symbol": "PIGL",
@@ -57,7 +66,7 @@
   "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-28T16:03+05:30",
+  "found": "2026-12-28T16:52+05:30",
   "mentioned": 30,
   "items": [
    {
@@ -217,8 +226,8 @@
       "u": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-5-after-cybersecurity-incident-psu-lender-suspends-digital-banking-services-14112203.html"
      },
      {
-      "t": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?",
-      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html"
+      "t": "Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold?",
+      "u": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-up-to-5-after-cybersecurity-incident-should-you-buy-sell-or-hold-14112537.html"
      }
     ],
     "also": ""
