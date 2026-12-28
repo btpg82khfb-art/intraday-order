@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T11:59+05:30",
+ "checked": "2026-12-28T13:26+05:30",
  "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,8 +48,8 @@
   "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-28T11:59+05:30",
-  "mentioned": 29,
+  "found": "2026-12-28T13:26+05:30",
+  "mentioned": 30,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -138,29 +138,19 @@
     "also": ""
    },
    {
-    "symbol": "OLECTRA",
-    "name": "Olectra Greentech",
+    "symbol": "AXISBANK",
+    "name": "Axis Bank",
     "mis": 5.0,
-    "match": "olectra greentech",
-    "text": "Olectra Greentech shares rally 8.5% after bagging Rs 800 crore order to supply 700 electric buses to...",
+    "match": "axis bank",
+    "text": "Axis Bank shares under pressure after cybersecurity incident disclosure; lender says ‘no impact on...",
     "news": [
      {
-      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
-      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "YESBANK",
-    "name": "Yes Bank",
-    "mis": 5.0,
-    "match": "yes bank",
-    "text": "Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender Mehta Hitech Industries Q2 (Consolidated YoY)",
-    "news": [
+      "t": "Axis Bank Cyber Attack",
+      "u": "https://www.moneycontrol.com/news/business/banks/8-banks-in-14-days-what-s-behind-the-string-of-cyber-incidents-at-axis-bank-kotak-and-others-14112310.html"
+     },
      {
-      "t": "Japan's SMFG confirms it is considering raising Yes Bank stake amid takeover reports",
-      "u": "https://www.moneycontrol.com/news/business/banks/japan-s-smfg-confirms-it-is-considering-raising-yes-bank-stake-amid-takeover-reports-14112264.html"
+      "t": "Cyberattacks hit SBI, Axis Bank and other lenders: 7 precautions to protect your money",
+      "u": "https://www.moneycontrol.com/news/business/personal-finance/cyberattacks-hit-sbi-axis-bank-and-other-lenders-is-your-bank-account-safe-7-precautions-to-protect-your-money-14112357.html"
      }
     ],
     "also": ""
@@ -253,6 +243,29 @@
     "match": "karur vysya bank",
     "text": "Karur Vysya Bank Karur Vysya Bank detected a suspected security incident affecting its mobile banking application, KVB DLite, originating from a few suspicious IP addresses.",
     "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank",
+    "mis": 5.0,
+    "match": "yes bank",
+    "text": "YES Bank The Board of Directors of YES Bank will meet on December 30 to consider a proposal to raise funds through the issuance of equity shares or equity-linked instruments.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "OLECTRA",
+    "name": "Olectra Greentech",
+    "mis": 5.0,
+    "match": "olectra greentech",
+    "text": "Olectra Greentech Olectra Greentech said Evey Trans has received a Letter of Award (LoA) from Bengaluru Metropolitan Transport Corporation (BMTC) for the supply, operation and maintenance of 700 electric buses for intra-city operations.",
+    "news": [
+     {
+      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
+      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
+     }
+    ],
     "also": ""
    },
    {
