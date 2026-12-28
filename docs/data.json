@@ -1,58 +1,14 @@
 {
- "checked": "2026-12-25T16:35+05:30",
- "since": "2026-12-24T15:30+05:30",
+ "checked": "2026-12-28T07:24+05:30",
+ "since": "2026-12-25T15:30+05:30",
  "errors": [],
  "tradable": [
   {
-   "name": "Updater Services Ltd",
-   "symbol": "UDS",
-   "time": "2026-12-24T20:41+05:30",
-   "text": "Announcement under Regulation 30 (LODR) - Receipt of order.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/faf96073-5032-43fc-9821-d967a367d294.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543996/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "VIP Industries Ltd-$",
-   "symbol": "VIPIND",
-   "time": "2026-12-24T18:38+05:30",
-   "text": "Please find attached Intimation.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1104a67f-819e-4392-b462-211c07199760.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/507880/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Krystal Integrated Services Ltd",
-   "symbol": "KRYSTAL",
-   "time": "2026-12-24T17:54+05:30",
-   "text": "Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6831d682-e9ea-422f-9344-a3f91f69bde1.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544149/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Aarti Industries Ltd",
-   "symbol": "AARTIIND",
-   "time": "2026-12-24T17:21+05:30",
-   "text": "Disclosure under Regulation 30(13) of the Securities and Exchange Board of India (LODR) Regulations, 2015 is attached.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ca38857-635a-4a07-a483-a82923588a08.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/524208/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
    "name": "RailTel Corporation of India Ltd",
    "symbol": "RAILTEL",
-   "time": "2026-12-24T15:59+05:30",
+   "time": "2026-12-25T18:13+05:30",
    "text": "New Order Received",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a84ccb-fdd4-471c-a56d-857268830629.pdf",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9211fd89-486f-4d3e-8eb4-ee0fdcd48973.pdf",
    "bse": "https://www.bseindia.com/stock-share-price/x/y/543265/",
    "mis": 5.0,
    "news": [],
@@ -61,6 +17,24 @@
  ],
  "excluded": [
   {
+   "name": "RMC Switchgears Ltd",
+   "symbol": "RMC",
+   "time": "2026-12-26T11:16+05:30",
+   "text": "LOA",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a013c3b8-dc8a-480f-9383-61c633a50e7a.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/540358/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
+   "name": "Smaart Tech Services Ltd",
+   "symbol": "SMAART",
+   "time": "2026-12-25T16:53+05:30",
+   "text": "Intimation for receiving works order",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a9091b2b-85dd-4fac-ab2b-a0e942a7c9f6.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/523449/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
    "name": "Admach Systems Ltd",
    "symbol": "ADMACH",
    "time": "2026-12-25T15:41+05:30",
@@ -68,107 +42,90 @@
    "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/854dbfa9-f662-4d6d-8a6a-9f22efa3c6f7.pdf",
    "bse": "https://www.bseindia.com/stock-share-price/x/y/544669/",
    "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Artefact Projects Ltd",
-   "symbol": "ARTEFACT",
-   "time": "2026-12-25T13:08+05:30",
-   "text": "Letter of Award",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1095346d-b59f-48d4-8892-e37418a86d64.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/531297/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Sillverton Industries Ltd",
-   "symbol": "SILLVERTON",
-   "time": "2026-12-24T20:09+05:30",
-   "text": "This is to inform you that the Company has made a writ petition before the Hon''ble Delhi High Court against the debarment of the Company by the National Council of Education Research and Training and Othr. The relevant disclosure in this regard was given in the Prospectus dated December 21, 2026 filed with the ROC and",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bb26ad22-5b81-4a94-a754-b695a4094d16.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/545078/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Sharika Enterprises Ltd",
-   "symbol": "SHARIKA",
-   "time": "2026-12-24T17:48+05:30",
-   "text": "Intimation of Receipt of Order from Punjab Energy Developement Agency (PEDA)",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ee9278f9-80d7-470b-ac8e-53afe2a99639.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/540786/",
-   "why": "Not allowed for intraday on Zerodha"
   }
  ],
  "picks": {
-  "title": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December",
-  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html",
+  "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
+  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
   "published": null,
-  "found": "2026-12-25T16:35+05:30",
-  "mentioned": 21,
+  "found": "2026-12-28T07:24+05:30",
+  "mentioned": 18,
   "items": [
    {
-    "symbol": "CHALET",
-    "name": "Chalet Hotels",
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge",
     "mis": 5.0,
-    "match": "chalet hotels",
-    "text": "Stocks in Focus on December 24: Coforge, Chalet Hotels, TVS Motor Company Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "COFORGE",
-    "name": "Coforge",
-    "mis": 5.0,
-    "match": "coforge",
-    "text": "Stocks in Focus on December 24: Coforge, Chalet Hotels, TVS Motor Company Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
+    "match": "bharat forge",
+    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
     "news": [
      {
-      "t": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html"
+      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "TVSMOTOR",
-    "name": "Tvs Motor Company ",
+    "symbol": "DATAPATTNS",
+    "name": "Data Patterns India",
     "mis": 5.0,
-    "match": "tvs motor company",
-    "text": "Stocks in Focus on December 24: Coforge, Chalet Hotels, TVS Motor Company Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
+    "match": "data patterns india",
+    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "BEL",
-    "name": "Bharat Electronics",
+    "symbol": "INFY",
+    "name": "Infosys",
     "mis": 5.0,
-    "match": "bharat electronics",
-    "text": "Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
+    "match": "infosys",
+    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
+    "news": [
+     {
+      "t": "Accumulate Infosys; target of Rs 1531: KR Choksey",
+      "u": "https://www.moneycontrol.com/news/recommendations/accumulate-infosys-targetrs-1531-kr-choksey_17531411.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "BEML",
+    "name": "Beml",
+    "mis": 5.0,
+    "match": "BEML",
+    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "HYUNDAI",
-    "name": "Hyundai Motor India",
+    "symbol": "CYIENTDLM",
+    "name": "Cyient Dlm",
     "mis": 5.0,
-    "match": "hyundai motor india",
-    "text": "Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
+    "match": "cyient dlm",
+    "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
+    "news": [
+     {
+      "t": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+      "u": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "RHIM",
+    "name": "Rhi Magnesita India",
+    "mis": 5.0,
+    "match": "rhi magnesita india",
+    "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "RUSTOMJEE",
-    "name": "Keystone Realtors",
+    "symbol": "HCC",
+    "name": "Hindustan Construction Co",
     "mis": 5.0,
-    "match": "keystone realtors",
-    "text": "Xtranet Technologies, Keystone Realtors, Bharat Electronics, Hyundai Motor India",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "SUNCLAY",
-    "name": "Sundaram Clayton",
-    "mis": 5.0,
-    "match": "sundaram clayton",
-    "text": "Anandakrishnan resigns from Sundaram Clayton board amid TVS family dispute Railway PSU stock: RVNL announces interim dividend, sets December 31 as record date",
+    "match": "HCC",
+    "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
     "news": [],
     "also": ""
    },
@@ -182,35 +139,39 @@
     "also": ""
    },
    {
-    "symbol": "NHPC",
-    "name": "Nhpc",
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy S Laboratories",
     "mis": 5.0,
-    "match": "NHPC",
-    "text": "NHPC NHPC has declared the commencement of commercial operations for the first 50 MW of capacity at its 600 MW solar PV station in Khavda, Gujarat.",
+    "match": "dr reddy s laboratories",
+    "text": "Dr Reddy's Laboratories Erez Israeli will step down as Chief Executive Officer (CEO) to pursue opportunities outside the company, effective March 31, 2027.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "EICHERMOT",
-    "name": "Eicher Motors",
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co",
     "mis": 5.0,
-    "match": "eicher motors",
-    "text": "Eicher Motors Royal Enfield's parent company, Eicher Motors, has made a strategic investment of up to Rs 43 crore to acquire a stake of up to 4.8 percent in WickedRide Adventure Services (Bounce).",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "MOLDTKPAC",
-    "name": "Mold-Tek Packaging",
-    "mis": 5.0,
-    "match": "mold tek packaging",
-    "text": "Mold-Tek Packaging Amicorp Capital (Mauritius) sold 9.58 lakh shares in Mold-Tek Packaging for Rs 29.72 crore.",
+    "match": "tata power",
+    "text": "Tata Power Company Tata Power Company has received a letter from the Ministry of Power extending the validity of the directions issued under Section 11 of the Electricity Act for its Mundra thermal power plant.",
     "news": [
      {
-      "t": "Mold-Tek Packaging Ltd: A niche packaging leader at an earnings inflection",
-      "u": "https://www.moneycontrol.com/news/business/moneycontrol-research/mold-tek-packaging-ltd-a-niche-packaging-leader-at-an-earnings-inflection-14109809.html"
+      "t": "Juniper Green Energy, Tata Power sign PPA for 85 MW hybrid project in Maharashtra",
+      "u": "https://www.moneycontrol.com/news/business/juniper-green-energy-tata-power-sign-ppa-for-85-mw-hybrid-projectmaharashtra_17531681.html"
+     },
+     {
+      "t": "Juniper Green Energy, Tata Power sign PPA for 85 MW hybrid project in Maharashtra",
+      "u": "https://www.moneycontrol.com/news/business/juniper-green-energy-tata-power-sign-ppa-for-85-mw-hybrid-projectmaharashtra_17531691.html"
      }
     ],
+    "also": ""
+   },
+   {
+    "symbol": "IRCON",
+    "name": "Ircon International",
+    "mis": 5.0,
+    "match": "ircon international",
+    "text": "HCC has secured a Rs 234.07 crore contract from IRCON International for slope protection and associated infrastructure works at Melli Yard in West Bengal, under Package II of the Sivok-Rangpo new broad-gauge railway line project.",
+    "news": [],
     "also": ""
    },
    {
