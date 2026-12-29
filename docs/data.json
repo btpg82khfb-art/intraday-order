@@ -1,20 +1,8 @@
 {
- "checked": "2026-12-28T16:52+05:30",
- "since": "2026-12-25T15:30+05:30",
+ "checked": "2026-12-29T08:31+05:30",
+ "since": "2026-12-28T15:30+05:30",
  "errors": [],
- "tradable": [
-  {
-   "name": "RailTel Corporation of India Ltd",
-   "symbol": "RAILTEL",
-   "time": "2026-12-25T18:13+05:30",
-   "text": "New Order Received",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9211fd89-486f-4d3e-8eb4-ee0fdcd48973.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543265/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  }
- ],
+ "tradable": [],
  "excluded": [
   {
    "name": "Icon Facilitators Ltd",
@@ -33,48 +21,21 @@
    "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6504b938-b001-44aa-a8e4-57f3f07313c4.pdf",
    "bse": "https://www.bseindia.com/stock-share-price/x/y/543912/",
    "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "RMC Switchgears Ltd",
-   "symbol": "RMC",
-   "time": "2026-12-26T11:16+05:30",
-   "text": "LOA",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a013c3b8-dc8a-480f-9383-61c633a50e7a.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/540358/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Smaart Tech Services Ltd",
-   "symbol": "SMAART",
-   "time": "2026-12-25T16:53+05:30",
-   "text": "Intimation for receiving works order",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a9091b2b-85dd-4fac-ab2b-a0e942a7c9f6.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/523449/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Admach Systems Ltd",
-   "symbol": "ADMACH",
-   "time": "2026-12-25T15:41+05:30",
-   "text": "Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/854dbfa9-f662-4d6d-8a6a-9f22efa3c6f7.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544669/",
-   "why": "Not allowed for intraday on Zerodha"
   }
  ],
  "picks": {
-  "title": "Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December",
-  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html",
+  "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
+  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
   "published": null,
-  "found": "2026-12-28T16:52+05:30",
-  "mentioned": 30,
+  "found": "2026-12-29T08:31+05:30",
+  "mentioned": 19,
   "items": [
    {
     "symbol": "BHARATFORG",
     "name": "Bharat Forge",
     "mis": 5.0,
     "match": "bharat forge",
-    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
+    "text": "Stocks in Focus on December 29: Bharat Forge, Rail Vikas Nigam, Nykaa Power and Instrumentation Gujarat, Vedanta Oil and Gas, Kotak Mahindra Bank",
     "news": [
      {
       "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
@@ -84,133 +45,74 @@
     "also": ""
    },
    {
-    "symbol": "DATAPATTNS",
-    "name": "Data Patterns India",
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam",
     "mis": 5.0,
-    "match": "data patterns india",
-    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
+    "match": "rail vikas nigam",
+    "text": "Stocks in Focus on December 29: Bharat Forge, Rail Vikas Nigam, Nykaa Power and Instrumentation Gujarat, Vedanta Oil and Gas, Kotak Mahindra Bank",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "INFY",
-    "name": "Infosys",
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank",
     "mis": 5.0,
-    "match": "infosys",
-    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
-    "news": [
-     {
-      "t": "Accumulate Infosys; target of Rs 1531: KR Choksey",
-      "u": "https://www.moneycontrol.com/news/recommendations/accumulate-infosys-targetrs-1531-kr-choksey_17531411.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "BEML",
-    "name": "Beml",
-    "mis": 5.0,
-    "match": "BEML",
-    "text": "Dr Reddy's Labs, Infosys, Bharat Forge, BEML, Data Patterns India, WeWork India IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM",
+    "match": "kotak mahindra bank",
+    "text": "Power and Instrumentation Gujarat, Vedanta Oil and Gas, Kotak Mahindra Bank PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "CYIENTDLM",
-    "name": "Cyient Dlm",
+    "symbol": "CREDITACC",
+    "name": "Creditaccess Grameen",
     "mis": 5.0,
-    "match": "cyient dlm",
-    "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
-    "news": [
-     {
-      "t": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
-      "u": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html"
-     },
-     {
-      "t": "Cyient DLM shares crash 20% to hit lower circuit after guidance cut; analysts see further downside",
-      "u": "https://www.moneycontrol.com/news/business/markets/cyient-dlm-shares-crash-20-to-hit-lower-circuit-after-guidance-cut-analysts-see-further-downside-14112237.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "RHIM",
-    "name": "Rhi Magnesita India",
-    "mis": 5.0,
-    "match": "rhi magnesita india",
-    "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
+    "match": "creditaccess grameen",
+    "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "HCC",
-    "name": "Hindustan Construction Co",
+    "symbol": "PCJEWELLER",
+    "name": "Pc Jeweller",
     "mis": 5.0,
-    "match": "HCC",
-    "text": "IOL Chemicals, HCC, RHI Magnesita India, Sterlite Technologies,Cyient DLM 50+ Live Trades a month",
+    "match": "pc jeweller",
+    "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "HUBTOWN",
-    "name": "Hubtown",
+    "symbol": "SUNCLAY",
+    "name": "Sundaram Clayton",
     "mis": 5.0,
-    "match": "hubtown",
-    "text": "Hubtown shares hit 10% lower circuit after notice from Investigating Officer; stock crashes 48% in f...",
+    "match": "sundaram clayton",
+    "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "DRREDDY",
-    "name": "Dr. Reddy S Laboratories",
+    "symbol": "BANKBARODA",
+    "name": "Bank Of Baroda",
     "mis": 5.0,
-    "match": "dr reddy s laboratories",
-    "text": "Dr Reddy's Laboratories Erez Israeli will step down as Chief Executive Officer (CEO) to pursue opportunities outside the company, effective March 31, 2027.",
+    "match": "bank of baroda",
+    "text": "BEW Engineering has entered into a consortium banking arrangement with Punjab National Bank as the lead bank and Bank of Baroda as a member bank to avail itself of credit facilities aggregating Rs 107.42 crore.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "TATAPOWER",
-    "name": "Tata Power Co",
+    "symbol": "PNB",
+    "name": "Punjab National Bank",
     "mis": 5.0,
-    "match": "tata power",
-    "text": "Tata Power Company Tata Power Company has received a letter from the Ministry of Power extending the validity of the directions issued under Section 11 of the Electricity Act for its Mundra thermal power plant.",
-    "news": [
-     {
-      "t": "Juniper Green Energy, Tata Power sign PPA for 85 MW hybrid project in Maharashtra",
-      "u": "https://www.moneycontrol.com/news/business/juniper-green-energy-tata-power-sign-ppa-for-85-mw-hybrid-projectmaharashtra_17531681.html"
-     },
-     {
-      "t": "Juniper Green Energy, Tata Power sign PPA for 85 MW hybrid project in Maharashtra",
-      "u": "https://www.moneycontrol.com/news/business/juniper-green-energy-tata-power-sign-ppa-for-85-mw-hybrid-projectmaharashtra_17531691.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "IRCON",
-    "name": "Ircon International",
-    "mis": 5.0,
-    "match": "ircon international",
-    "text": "HCC has secured a Rs 234.07 crore contract from IRCON International for slope protection and associated infrastructure works at Melli Yard in West Bengal, under Package II of the Sivok-Rangpo new broad-gauge railway line project.",
+    "match": "punjab national bank",
+    "text": "BEW Engineering has entered into a consortium banking arrangement with Punjab National Bank as the lead bank and Bank of Baroda as a member bank to avail itself of credit facilities aggregating Rs 107.42 crore.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "DEVYANI",
-    "name": "Devyani International",
+    "symbol": "VEDL",
+    "name": "Vedanta",
     "mis": 5.0,
-    "match": "devyani international",
-    "text": "Devyani International Anupam Kumar has resigned as the Chief Financial Officer and Key Managerial Personnel of Devyani International, effective January 8, 2027.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "SBILIFE",
-    "name": "Sbi Life Insurance Co",
-    "mis": 5.0,
-    "match": "sbi life insurance",
-    "text": "SBI Life Insurance Company SBI Life Insurance Company has reported a suspected security incident affecting one of its internet-facing applications, in which an unusually high volume of requests was detected originating from a few IP addresses.",
+    "match": "vedanta",
+    "text": "Arpit Mundra has resigned as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the company, effective December 28, to pursue career opportunities outside the Vedanta Group.",
     "news": [],
     "also": ""
    },
@@ -219,7 +121,7 @@
     "name": "Bank Of India",
     "mis": 5.0,
     "match": "bank of india",
-    "text": "Bank of India Bank of India said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA), with the credentials of a few customers suspected to have been compromised.",
+    "text": "The Reserve Bank of India (RBI) has approved the re-designation of Jaideep Hansraj and Paritosh Kashyap as Joint Managing Directors of Kotak Mahindra Bank, effective January 1, 2027.",
     "news": [
      {
       "t": "Bank of India Shares",
@@ -233,70 +135,29 @@
     "also": ""
    },
    {
-    "symbol": "CSBBANK",
-    "name": "Csb Bank",
+    "symbol": "NYKAA",
+    "name": "Fsn E Commerce Ventures",
     "mis": 5.0,
-    "match": "csb bank",
-    "text": "CSB Bank CSB Bank has detected unauthorised transactions in certain customer accounts. Based on the bank's assessment, these transactions are suspected to have resulted from a cyber incident.",
+    "match": "fsn e commerce ventures",
+    "text": "FSN E-Commerce Ventures Nykaa Nykaa and the founder group of Dot & Key have revised their shareholders' agreement to support Dot & Key's continued growth and the ongoing association of its founders, Suyash Saraf and Anisha Saraf, with the brand.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "KARURVYSYA",
-    "name": "Karur Vysya Bank",
+    "symbol": "INDIANB",
+    "name": "Indian Bank",
     "mis": 5.0,
-    "match": "karur vysya bank",
-    "text": "Karur Vysya Bank Karur Vysya Bank detected a suspected security incident affecting its mobile banking application, KVB DLite, originating from a few suspicious IP addresses.",
+    "match": "indian bank",
+    "text": "Indian Bank Indian Bank's GIFT City branch has raised long-term US dollar funds amounting to US$300 million, with a tenure of five years.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "YESBANK",
-    "name": "Yes Bank",
+    "symbol": "CANFINHOME",
+    "name": "Can Fin Homes",
     "mis": 5.0,
-    "match": "yes bank",
-    "text": "YES Bank The Board of Directors of YES Bank will meet on December 30 to consider a proposal to raise funds through the issuance of equity shares or equity-linked instruments.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "OLECTRA",
-    "name": "Olectra Greentech",
-    "mis": 5.0,
-    "match": "olectra greentech",
-    "text": "Olectra Greentech Olectra Greentech said Evey Trans has received a Letter of Award (LoA) from Bengaluru Metropolitan Transport Corporation (BMTC) for the supply, operation and maintenance of 700 electric buses for intra-city operations.",
-    "news": [
-     {
-      "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
-      "u": "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "JKCEMENT",
-    "name": "Jk Cement",
-    "mis": 5.0,
-    "match": "jk cement",
-    "text": "JK Cement JK Cement has been declared the preferred bidder for the mining lease of the New Umrangso Limestone Block, spread over an area of 31 hectares in Umrangso, Assam.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "KIRLOSIND",
-    "name": "Kirloskar Industries",
-    "mis": 5.0,
-    "match": "kirloskar industries",
-    "text": "Kirloskar Industries Kirloskar Industries' subsidiary, Kirloskar Ferrous Industries, will temporarily suspend operations at its Hiriyur plant in Karnataka for approximately five months, effective December 26, to undertake capital repairs.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "MHRIL",
-    "name": "Mahindra Holidays",
-    "mis": 5.0,
-    "match": "mahindra holidays",
-    "text": "Mahindra Holidays & Resorts India Mahindra Holidays & Resorts India has received an assessment order from the Income Tax Department for Assessment Year (AY) 2023-24.",
+    "match": "can fin homes",
+    "text": "Can Fin Homes Stock Trades Ex-Date for Buy Back",
     "news": [],
     "also": ""
    },
