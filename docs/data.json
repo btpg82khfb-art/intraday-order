@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T08:31+05:30",
+ "checked": "2026-12-29T10:29+05:30",
  "since": "2026-12-28T15:30+05:30",
  "errors": [],
  "tradable": [],
@@ -27,7 +27,7 @@
   "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
   "published": null,
-  "found": "2026-12-29T08:31+05:30",
+  "found": "2026-12-29T10:29+05:30",
   "mentioned": 19,
   "items": [
    {
@@ -59,7 +59,12 @@
     "mis": 5.0,
     "match": "kotak mahindra bank",
     "text": "Power and Instrumentation Gujarat, Vedanta Oil and Gas, Kotak Mahindra Bank PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton",
-    "news": [],
+    "news": [
+     {
+      "t": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?",
+      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html"
+     }
+    ],
     "also": ""
    },
    {
@@ -77,7 +82,16 @@
     "mis": 5.0,
     "match": "pc jeweller",
     "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
-    "news": [],
+    "news": [
+     {
+      "t": "PC Jeweller shares rise over 2% as company launches Rs 480-crore QIP at Rs 13.41 floor price",
+      "u": "https://www.moneycontrol.com/news/business/markets/pc-jeweller-shares-rise-over-2-as-company-launches-rs-480-crore-qip-at-rs-13-41-floor-price-14112794.html"
+     },
+     {
+      "t": "PC Jeweller launches QIP issue to raise up to Rs 480 crore",
+      "u": "https://www.moneycontrol.com/news/business/companies/pc-jeweller-launches-qip-issue-to-raise-up-to-rs-480-crore-14112816.html"
+     }
+    ],
     "also": ""
    },
    {
@@ -86,6 +100,33 @@
     "mis": 5.0,
     "match": "sundaram clayton",
     "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "CYIENTDLM",
+    "name": "Cyient Dlm",
+    "mis": 5.0,
+    "match": "cyient dlm",
+    "text": "Cyient DLM shares extend sell-off, plunge 30% in two sessions after sharp earnings guidance cut",
+    "news": [
+     {
+      "t": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+      "u": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html"
+     },
+     {
+      "t": "Cyient DLM shares extend sell-off, plunge 30% in two sessions after sharp earnings guidance cut",
+      "u": "https://www.moneycontrol.com/news/business/markets/cyient-dlm-shares-extend-sell-off-plunge-30-in-two-sessions-after-sharp-earnings-guidance-cut-14112826.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta",
+    "mis": 5.0,
+    "match": "vedanta",
+    "text": "Vedanta Aluminium shares fall 2.5% as CFO Anup Agarwal resigns; Rahul Arora named interim CFO",
     "news": [],
     "also": ""
    },
@@ -104,16 +145,12 @@
     "mis": 5.0,
     "match": "punjab national bank",
     "text": "BEW Engineering has entered into a consortium banking arrangement with Punjab National Bank as the lead bank and Bank of Baroda as a member bank to avail itself of credit facilities aggregating Rs 107.42 crore.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "VEDL",
-    "name": "Vedanta",
-    "mis": 5.0,
-    "match": "vedanta",
-    "text": "Arpit Mundra has resigned as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the company, effective December 28, to pursue career opportunities outside the Vedanta Group.",
-    "news": [],
+    "news": [
+     {
+      "t": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?",
+      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html"
+     }
+    ],
     "also": ""
    },
    {
