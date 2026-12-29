@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T13:12+05:30",
+ "checked": "2026-12-29T14:07+05:30",
  "since": "2026-12-28T15:30+05:30",
  "errors": [],
  "tradable": [],
@@ -27,8 +27,8 @@
   "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
   "published": null,
-  "found": "2026-12-29T13:12+05:30",
-  "mentioned": 20,
+  "found": "2026-12-29T14:08+05:30",
+  "mentioned": 19,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -100,21 +100,17 @@
     "also": ""
    },
    {
-    "symbol": "PREMEXPLN",
-    "name": "Premier Explosives",
+    "symbol": "SAGILITY",
+    "name": "Sagility",
     "mis": 5.0,
-    "match": "premier explosives",
-    "text": "Premier Explosives, SPML Infra shares rally up to 13% on major order wins; check details",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "SPMLINFRA",
-    "name": "Spml Infra",
-    "mis": 5.0,
-    "match": "spml infra",
-    "text": "Premier Explosives, SPML Infra shares rally up to 13% on major order wins; check details",
-    "news": [],
+    "match": "sagility",
+    "text": "Sagility shares gain 2% as Kotak sees up to 42% upside, expects double-digit organic growth to susta...",
+    "news": [
+     {
+      "t": "Sagility shares gain 2% as Kotak sees up to 42% upside, expects double-digit organic growth to sustain",
+      "u": "https://www.moneycontrol.com/news/business/markets/sagility-shares-gain-2-as-kotak-sees-42-upside-expects-double-digit-organic-growth-to-sustain-14112977.html"
+     }
+    ],
     "also": ""
    },
    {
