@@ -1,8 +1,20 @@
 {
- "checked": "2026-12-29T14:07+05:30",
+ "checked": "2026-12-29T14:58+05:30",
  "since": "2026-12-28T15:30+05:30",
  "errors": [],
- "tradable": [],
+ "tradable": [
+  {
+   "name": "Solar Industries India Ltd",
+   "symbol": "SOLARINDS",
+   "time": "2026-12-29T14:33+05:30",
+   "text": "Intimation of receipt of export order for Supply of Defence Products of INR 3400 Crores.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/532725/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  }
+ ],
  "excluded": [
   {
    "name": "Icon Facilitators Ltd",
@@ -27,8 +39,8 @@
   "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
   "published": null,
-  "found": "2026-12-29T14:08+05:30",
-  "mentioned": 19,
+  "found": "2026-12-29T14:59+05:30",
+  "mentioned": 20,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -97,6 +109,20 @@
     "match": "sundaram clayton",
     "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
     "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "IIFL",
+    "name": "Iifl Finance",
+    "mis": 5.0,
+    "match": "iifl finance",
+    "text": "IIFL Finance shares fall 2%; Blackstone commitment cheers brokerages, but tax concerns remain; HSBC ...",
+    "news": [
+     {
+      "t": "Buy IIFL Finance; target of Rs 610: Motilal Oswal",
+      "u": "https://www.moneycontrol.com/news/business/stocks/buy-iifl-finance-target-of-rs-610-motilal-oswal-14112823.html"
+     }
+    ],
     "also": ""
    },
    {
