@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T14:58+05:30",
+ "checked": "2026-12-29T15:48+05:30",
  "since": "2026-12-28T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -16,6 +16,15 @@
   }
  ],
  "excluded": [
+  {
+   "name": "Ahasolar Technologies Ltd",
+   "symbol": "AHASOLAR",
+   "time": "2026-12-29T15:11+05:30",
+   "text": "Intimation of Receipt of Work Order.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1144c4fe-fd6d-4bc7-82a4-021e74b351d9.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543941/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
   {
    "name": "Icon Facilitators Ltd",
    "symbol": "ICON",
@@ -39,7 +48,7 @@
   "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
   "published": null,
-  "found": "2026-12-29T14:59+05:30",
+  "found": "2026-12-29T15:48+05:30",
   "mentioned": 20,
   "items": [
    {
