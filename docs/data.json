@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T10:29+05:30",
+ "checked": "2026-12-29T11:49+05:30",
  "since": "2026-12-28T15:30+05:30",
  "errors": [],
  "tradable": [],
@@ -27,8 +27,8 @@
   "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
   "published": null,
-  "found": "2026-12-29T10:29+05:30",
-  "mentioned": 19,
+  "found": "2026-12-29T11:49+05:30",
+  "mentioned": 20,
   "items": [
    {
     "symbol": "BHARATFORG",
@@ -104,30 +104,35 @@
     "also": ""
    },
    {
-    "symbol": "CYIENTDLM",
-    "name": "Cyient Dlm",
+    "symbol": "PREMEXPLN",
+    "name": "Premier Explosives",
     "mis": 5.0,
-    "match": "cyient dlm",
-    "text": "Cyient DLM shares extend sell-off, plunge 30% in two sessions after sharp earnings guidance cut",
-    "news": [
-     {
-      "t": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
-      "u": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html"
-     },
-     {
-      "t": "Cyient DLM shares extend sell-off, plunge 30% in two sessions after sharp earnings guidance cut",
-      "u": "https://www.moneycontrol.com/news/business/markets/cyient-dlm-shares-extend-sell-off-plunge-30-in-two-sessions-after-sharp-earnings-guidance-cut-14112826.html"
-     }
-    ],
+    "match": "premier explosives",
+    "text": "Premier Explosives, SPML Infra shares rally up to 13% on major order wins; check details",
+    "news": [],
     "also": ""
    },
    {
-    "symbol": "VEDL",
-    "name": "Vedanta",
+    "symbol": "SPMLINFRA",
+    "name": "Spml Infra",
     "mis": 5.0,
-    "match": "vedanta",
-    "text": "Vedanta Aluminium shares fall 2.5% as CFO Anup Agarwal resigns; Rahul Arora named interim CFO",
+    "match": "spml infra",
+    "text": "Premier Explosives, SPML Infra shares rally up to 13% on major order wins; check details",
     "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank",
+    "mis": 5.0,
+    "match": "bandhan bank",
+    "text": "CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity inc...",
+    "news": [
+     {
+      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
+      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
+     }
+    ],
     "also": ""
    },
    {
@@ -151,6 +156,15 @@
       "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html"
      }
     ],
+    "also": ""
+   },
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta",
+    "mis": 5.0,
+    "match": "vedanta",
+    "text": "Arpit Mundra has resigned as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the company, effective December 28, to pursue career opportunities outside the Vedanta Group.",
+    "news": [],
     "also": ""
    },
    {
@@ -205,20 +219,6 @@
     "match": "ambuja cements",
     "text": "Ambuja Cements Bandhan Bank",
     "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "BANDHANBNK",
-    "name": "Bandhan Bank",
-    "mis": 5.0,
-    "match": "bandhan bank",
-    "text": "Bandhan Bank Kaynes Technology India",
-    "news": [
-     {
-      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
-      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
-     }
-    ],
     "also": ""
    },
    {
