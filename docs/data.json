@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T11:49+05:30",
+ "checked": "2026-12-29T13:12+05:30",
  "since": "2026-12-28T15:30+05:30",
  "errors": [],
  "tradable": [],
@@ -27,7 +27,7 @@
   "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
   "published": null,
-  "found": "2026-12-29T11:49+05:30",
+  "found": "2026-12-29T13:12+05:30",
   "mentioned": 20,
   "items": [
    {
@@ -86,10 +86,6 @@
      {
       "t": "PC Jeweller shares rise over 2% as company launches Rs 480-crore QIP at Rs 13.41 floor price",
       "u": "https://www.moneycontrol.com/news/business/markets/pc-jeweller-shares-rise-over-2-as-company-launches-rs-480-crore-qip-at-rs-13-41-floor-price-14112794.html"
-     },
-     {
-      "t": "PC Jeweller launches QIP issue to raise up to Rs 480 crore",
-      "u": "https://www.moneycontrol.com/news/business/companies/pc-jeweller-launches-qip-issue-to-raise-up-to-rs-480-crore-14112816.html"
      }
     ],
     "also": ""
@@ -119,20 +115,6 @@
     "match": "spml infra",
     "text": "Premier Explosives, SPML Infra shares rally up to 13% on major order wins; check details",
     "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "BANDHANBNK",
-    "name": "Bandhan Bank",
-    "mis": 5.0,
-    "match": "bandhan bank",
-    "text": "CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity inc...",
-    "news": [
-     {
-      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
-      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
-     }
-    ],
     "also": ""
    },
    {
@@ -219,6 +201,20 @@
     "match": "ambuja cements",
     "text": "Ambuja Cements Bandhan Bank",
     "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank",
+    "mis": 5.0,
+    "match": "bandhan bank",
+    "text": "Bandhan Bank Kaynes Technology India",
+    "news": [
+     {
+      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
+      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
+     }
+    ],
     "also": ""
    },
    {
