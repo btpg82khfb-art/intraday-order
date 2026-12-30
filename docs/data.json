@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T11:30+05:30",
+ "checked": "2026-12-30T12:33+05:30",
  "since": "2026-12-29T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -28,6 +28,15 @@
  ],
  "excluded": [
   {
+   "name": "United Drilling Tools Ltd",
+   "symbol": "UNIDT",
+   "time": "2026-12-30T11:54+05:30",
+   "text": "Receipt of order from ONGC for supply of Side Pocket Mandrels and Gas Lift Valve",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/98d9639d-9d64-43c2-80d6-eeff446b829e.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/522014/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
    "name": "Rentomojo Ltd",
    "symbol": "RENTOMOJO",
    "time": "2026-12-29T17:31+05:30",
@@ -41,7 +50,7 @@
   "title": "Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html",
   "published": null,
-  "found": "2026-12-30T11:31+05:30",
+  "found": "2026-12-30T12:33+05:30",
   "mentioned": 20,
   "items": [
    {
@@ -94,14 +103,14 @@
     "name": "Cupid",
     "mis": 2.0,
     "match": "cupid",
-    "text": "Cupid shares hit 20% lower circuit on F&O debut JK Cement",
+    "text": "Cupid hits 26% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
     "news": [
      {
-      "t": "Cupid hits 20% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
+      "t": "Cupid hits 26% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
       "u": "https://www.moneycontrol.com/news/business/markets/cupid-hits-20-lower-circuit-tfci-baazar-style-other-aditya-halwasiya-stocks-crash-up-to-20-14113602.html"
      },
      {
-      "t": "Cupid shares hit 20% lower circuit on F&O debut",
+      "t": "Cupid shares hit 26% lower circuit on F&O debut",
       "u": "https://www.moneycontrol.com/news/business/markets/cupid-shares-hit-10-lower-circuit-on-f-o-debut-14113542.html"
      }
     ],
