@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T07:19+05:30",
+ "checked": "2026-12-30T08:04+05:30",
  "since": "2026-12-29T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -41,8 +41,8 @@
   "title": "Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html",
   "published": null,
-  "found": "2026-12-30T07:20+05:30",
-  "mentioned": 16,
+  "found": "2026-12-30T08:04+05:30",
+  "mentioned": 20,
   "items": [
    {
     "symbol": "JKCEMENT",
@@ -113,6 +113,33 @@
     "mis": 5.0,
     "match": "interglobe aviation",
     "text": "InterGlobe Aviation IndiGo has announced plans to commence international flight services from Navi Mumbai International Airport (NMIA) on February 15 next year, starting with a direct flight to Kathmandu, according to a PTI report.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "VBL",
+    "name": "Varun Beverages",
+    "mis": 5.0,
+    "match": "varun beverages",
+    "text": "Varun Beverages Varun Beverages Holding (Zimbabwe), a joint venture company in Zimbabwe, has been voluntarily struck off.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "ITC",
+    "name": "Itc",
+    "mis": 5.0,
+    "match": "ITC",
+    "text": "ICICI Life Insurance has received an order from the Deputy Commissioner of State Tax, Maharashtra, upholding a tax demand of Rs 138.83 crore for FY23 due to the reversal of input tax credit (ITC) and a mismatch in ITC.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "RBLBANK",
+    "name": "Rbl Bank",
+    "mis": 5.0,
+    "match": "rbl bank",
+    "text": "RBL Bank The Assistant Commissioner of State Tax, Mumbai, has dropped the entire tax demand of Rs 173.08 crore, including interest and penalty, for FY23.",
     "news": [],
     "also": ""
    },
