@@ -1,8 +1,19 @@
 {
- "checked": "2026-12-30T15:52+05:30",
+ "checked": "2026-12-30T16:36+05:30",
  "since": "2026-12-29T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Moil Ltd",
+   "symbol": "MOIL",
+   "time": "2026-12-30T16:04+05:30",
+   "text": "Tax Demand from IT Department",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c6db55c6-461a-4ea1-8efb-78bbbddff12e.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/533286/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Sudarshan Chemical Industries Ltd",
    "symbol": "SUDARSCHEM",
@@ -59,8 +70,8 @@
   "title": "Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html",
   "published": null,
-  "found": "2026-12-30T15:52+05:30",
-  "mentioned": 20,
+  "found": "2026-12-30T16:36+05:30",
+  "mentioned": 19,
   "items": [
    {
     "symbol": "JKCEMENT",
@@ -105,20 +116,6 @@
     "match": "ashoka buildcon",
     "text": "Ashoka Buildcon, Interarch Building Solutions, Sagar Defence, Supreet Chemicals 50+ Live Trades a month",
     "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "PATANJALI",
-    "name": "Patanjali Foods",
-    "mis": 5.0,
-    "match": "patanjali foods",
-    "text": "Patanjali Foods shares crash 26% ahead of board meeting on Jan 4; here’s what investors should do",
-    "news": [
-     {
-      "t": "Patanjali Foods shares crash 26% ahead of board meeting on Jan 4; here’s what investors should do",
-      "u": "https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-crash-record-30-ahead-of-board-meeting-on-jan-4-here-s-what-investors-should-do-14113691.html"
-     }
-    ],
     "also": ""
    },
    {
@@ -190,7 +187,12 @@
     "mis": 5.0,
     "match": "SAIL",
     "text": "SAIL",
-    "news": [],
+    "news": [
+     {
+      "t": "Nifty Metal index falls for 4th day, crashes over 2%; SAIL, NALCO lead losses: Here's why",
+      "u": "https://www.moneycontrol.com/news/business/markets/nifty-metal-index-falls-for-4th-day-crashes-over-2-sail-nalco-lead-losses-here-s-why-14113860.html"
+     }
+    ],
     "also": ""
    }
   ]
