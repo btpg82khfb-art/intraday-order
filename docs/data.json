@@ -1,15 +1,26 @@
 {
- "checked": "2026-12-29T16:34+05:30",
- "since": "2026-12-28T15:30+05:30",
+ "checked": "2026-12-30T07:19+05:30",
+ "since": "2026-12-29T15:30+05:30",
  "errors": [],
  "tradable": [
   {
-   "name": "Solar Industries India Ltd",
-   "symbol": "SOLARINDS",
-   "time": "2026-12-29T14:33+05:30",
-   "text": "Intimation of receipt of export order for Supply of Defence Products of INR 3400 Crores.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/532725/",
+   "name": "Sudarshan Chemical Industries Ltd",
+   "symbol": "SUDARSCHEM",
+   "time": "2026-12-29T17:32+05:30",
+   "text": "Receipt of GST Order dated 29 December, 2026",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/993f2f2f-ad16-49e9-b85d-5ed89bff99f2.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/506655/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Schaeffler India Ltd",
+   "symbol": "SCHAEFFLER",
+   "time": "2026-12-29T16:46+05:30",
+   "text": "Intimation of receipt of Order",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/562b5e4d-0402-4e85-8f97-a585b869a64f.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/505790/",
    "mis": 5.0,
    "news": [],
    "also": ""
@@ -17,235 +28,119 @@
  ],
  "excluded": [
   {
-   "name": "Ahasolar Technologies Ltd",
-   "symbol": "AHASOLAR",
-   "time": "2026-12-29T15:11+05:30",
-   "text": "Intimation of Receipt of Work Order.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1144c4fe-fd6d-4bc7-82a4-021e74b351d9.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543941/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Icon Facilitators Ltd",
-   "symbol": "ICON",
-   "time": "2026-12-28T16:14+05:30",
-   "text": "Intimation of Receipt of Order for Electro Mechanical Manpower Services",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84781043-3783-4efb-ac89-34b7eb7fd3aa.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544426/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Power and Instrumentation (Gujarat) Ltd",
-   "symbol": "PIGL",
-   "time": "2026-12-28T15:57+05:30",
-   "text": "Order bagged Announcement",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6504b938-b001-44aa-a8e4-57f3f07313c4.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543912/",
+   "name": "Rentomojo Ltd",
+   "symbol": "RENTOMOJO",
+   "time": "2026-12-29T17:31+05:30",
+   "text": "Intimation under Regulation 30 of SEBI (LODR) - Receipt of GST Order for FY 22-23",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/414d164b-1cc1-4d5a-8d4a-0bc5d3295316.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544915/",
    "why": "Not allowed for intraday on Zerodha"
   }
  ],
  "picks": {
-  "title": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
-  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html",
+  "title": "Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December",
+  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html",
   "published": null,
-  "found": "2026-12-29T16:34+05:30",
-  "mentioned": 19,
+  "found": "2026-12-30T07:20+05:30",
+  "mentioned": 16,
   "items": [
    {
-    "symbol": "BHARATFORG",
-    "name": "Bharat Forge",
+    "symbol": "JKCEMENT",
+    "name": "Jk Cement",
     "mis": 5.0,
-    "match": "bharat forge",
-    "text": "Stocks in Focus on December 29: Bharat Forge, Rail Vikas Nigam, Nykaa Power and Instrumentation Gujarat, Vedanta Oil and Gas, Kotak Mahindra Bank",
-    "news": [
-     {
-      "t": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "RVNL",
-    "name": "Rail Vikas Nigam",
-    "mis": 5.0,
-    "match": "rail vikas nigam",
-    "text": "Stocks in Focus on December 29: Bharat Forge, Rail Vikas Nigam, Nykaa Power and Instrumentation Gujarat, Vedanta Oil and Gas, Kotak Mahindra Bank",
+    "match": "jk cement",
+    "text": "Stocks in Focus on December 30: Varroc Engineering, JK Cement, Jio Financial Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "KOTAKBANK",
-    "name": "Kotak Mahindra Bank",
+    "symbol": "VARROC",
+    "name": "Varroc Engineering",
     "mis": 5.0,
-    "match": "kotak mahindra bank",
-    "text": "Power and Instrumentation Gujarat, Vedanta Oil and Gas, Kotak Mahindra Bank PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton",
-    "news": [
-     {
-      "t": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?",
-      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "CREDITACC",
-    "name": "Creditaccess Grameen",
-    "mis": 5.0,
-    "match": "creditaccess grameen",
-    "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
+    "match": "varroc engineering",
+    "text": "Stocks in Focus on December 30: Varroc Engineering, JK Cement, Jio Financial Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "PCJEWELLER",
-    "name": "Pc Jeweller",
+    "symbol": "NLCINDIA",
+    "name": "Nlc India",
     "mis": 5.0,
-    "match": "pc jeweller",
-    "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
-    "news": [
-     {
-      "t": "PC Jeweller shares rise over 2% as company launches Rs 480-crore QIP at Rs 13.41 floor price",
-      "u": "https://www.moneycontrol.com/news/business/markets/pc-jeweller-shares-rise-over-2-as-company-launches-rs-480-crore-qip-at-rs-13-41-floor-price-14112794.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "SUNCLAY",
-    "name": "Sundaram Clayton",
-    "mis": 5.0,
-    "match": "sundaram clayton",
-    "text": "PC Jeweller, Lloyds Metals and Energy, CreditAccess Grameen, Sundaram-Clayton 50+ Live Trades a month",
+    "match": "nlc india",
+    "text": "Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India Ashoka Buildcon, Interarch Building Solutions, Sagar Defence, Supreet Chemicals",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "IIFL",
-    "name": "Iifl Finance",
+    "symbol": "PWL",
+    "name": "Physicswallah",
     "mis": 5.0,
-    "match": "iifl finance",
-    "text": "IIFL Finance shares fall 2%; Blackstone commitment cheers brokerages, but tax concerns remain; HSBC ...",
-    "news": [
-     {
-      "t": "Buy IIFL Finance; target of Rs 610: Motilal Oswal",
-      "u": "https://www.moneycontrol.com/news/business/stocks/buy-iifl-finance-target-of-rs-610-motilal-oswal-14112823.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "BANKBARODA",
-    "name": "Bank Of Baroda",
-    "mis": 5.0,
-    "match": "bank of baroda",
-    "text": "BEW Engineering has entered into a consortium banking arrangement with Punjab National Bank as the lead bank and Bank of Baroda as a member bank to avail itself of credit facilities aggregating Rs 107.42 crore.",
+    "match": "physicswallah",
+    "text": "Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India Ashoka Buildcon, Interarch Building Solutions, Sagar Defence, Supreet Chemicals",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "PNB",
-    "name": "Punjab National Bank",
+    "symbol": "ASHOKA",
+    "name": "Ashoka Buildcon",
     "mis": 5.0,
-    "match": "punjab national bank",
-    "text": "BEW Engineering has entered into a consortium banking arrangement with Punjab National Bank as the lead bank and Bank of Baroda as a member bank to avail itself of credit facilities aggregating Rs 107.42 crore.",
-    "news": [
-     {
-      "t": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?",
-      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "VEDL",
-    "name": "Vedanta",
-    "mis": 5.0,
-    "match": "vedanta",
-    "text": "Arpit Mundra has resigned as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the company, effective December 28, to pursue career opportunities outside the Vedanta Group.",
+    "match": "ashoka buildcon",
+    "text": "Ashoka Buildcon, Interarch Building Solutions, Sagar Defence, Supreet Chemicals 50+ Live Trades a month",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "BANKINDIA",
-    "name": "Bank Of India",
+    "symbol": "IRCTC",
+    "name": "Indian Rail Tour Corp",
     "mis": 5.0,
-    "match": "bank of india",
-    "text": "The Reserve Bank of India (RBI) has approved the re-designation of Jaideep Hansraj and Paritosh Kashyap as Joint Managing Directors of Kotak Mahindra Bank, effective January 1, 2027.",
-    "news": [
-     {
-      "t": "Bank of India Shares",
-      "u": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-5-after-cybersecurity-incident-psu-lender-suspends-digital-banking-services-14112203.html"
-     },
-     {
-      "t": "Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold?",
-      "u": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-up-to-5-after-cybersecurity-incident-should-you-buy-sell-or-hold-14112537.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "NYKAA",
-    "name": "Fsn E Commerce Ventures",
-    "mis": 5.0,
-    "match": "fsn e commerce ventures",
-    "text": "FSN E-Commerce Ventures Nykaa Nykaa and the founder group of Dot & Key have revised their shareholders' agreement to support Dot & Key's continued growth and the ongoing association of its founders, Suyash Saraf and Anisha Saraf, with the brand.",
+    "match": "IRCTC",
+    "text": "IRCTC dividend: Record date on January 1; highest interim dividend since 2021 Nifty may remain in 24,500-26,000 range till March 2027, says Emkay; lists 5 stocks to short and 6 t...",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "INDIANB",
-    "name": "Indian Bank",
+    "symbol": "SJVN",
+    "name": "Sjvn",
     "mis": 5.0,
-    "match": "indian bank",
-    "text": "Indian Bank Indian Bank's GIFT City branch has raised long-term US dollar funds amounting to US$300 million, with a tenure of five years.",
+    "match": "SJVN",
+    "text": "Juniper Green Energy has signed a Power Purchase Agreement (PPA) with SJVN for a 300 MW hybrid power project.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "CANFINHOME",
-    "name": "Can Fin Homes",
+    "symbol": "INDIGO",
+    "name": "Interglobe Aviation",
     "mis": 5.0,
-    "match": "can fin homes",
-    "text": "Can Fin Homes Stock Trades Ex-Date for Buy Back",
+    "match": "interglobe aviation",
+    "text": "InterGlobe Aviation IndiGo has announced plans to commence international flight services from Navi Mumbai International Airport (NMIA) on February 15 next year, starting with a direct flight to Kathmandu, according to a PTI report.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "AMBUJACEM",
-    "name": "Ambuja Cements",
-    "mis": 5.0,
-    "match": "ambuja cements",
-    "text": "Ambuja Cements Bandhan Bank",
+    "symbol": "DOLLAR",
+    "name": "Dollar Industries",
+    "mis": 2.0,
+    "match": "dollar industries",
+    "text": "Dollar Industries Promoter entity Dollar Holdings acquired 4 lakh shares, representing 0.7% of Dollar Industries' paid-up equity, for Rs 9.6 crore at Rs 240.05 apiece.",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "BANDHANBNK",
-    "name": "Bandhan Bank",
+    "symbol": "IOC",
+    "name": "Indian Oil Corp",
     "mis": 5.0,
-    "match": "bandhan bank",
-    "text": "Bandhan Bank Kaynes Technology India",
-    "news": [
-     {
-      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
-      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
-     }
-    ],
+    "match": "indian oil",
+    "text": "Indian Oil Corporation Stock Trades Ex-Date for Rights",
+    "news": [],
     "also": ""
    },
    {
-    "symbol": "MANAPPURAM",
-    "name": "Manappuram Finance",
+    "symbol": "SAIL",
+    "name": "Steel Authority Of India",
     "mis": 5.0,
-    "match": "manappuram finance",
-    "text": "Manappuram Finance",
-    "news": [
-     {
-      "t": "Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance",
-      "u": "https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html"
-     }
-    ],
+    "match": "SAIL",
+    "text": "SAIL",
+    "news": [],
     "also": ""
    }
   ]
