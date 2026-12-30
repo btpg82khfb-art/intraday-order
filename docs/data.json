@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T12:33+05:30",
+ "checked": "2026-12-30T13:37+05:30",
  "since": "2026-12-29T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -50,8 +50,8 @@
   "title": "Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html",
   "published": null,
-  "found": "2026-12-30T12:33+05:30",
-  "mentioned": 20,
+  "found": "2026-12-30T13:38+05:30",
+  "mentioned": 21,
   "items": [
    {
     "symbol": "JKCEMENT",
@@ -99,21 +99,21 @@
     "also": ""
    },
    {
-    "symbol": "CUPID",
-    "name": "Cupid",
-    "mis": 2.0,
-    "match": "cupid",
-    "text": "Cupid hits 26% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
-    "news": [
-     {
-      "t": "Cupid hits 26% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
-      "u": "https://www.moneycontrol.com/news/business/markets/cupid-hits-20-lower-circuit-tfci-baazar-style-other-aditya-halwasiya-stocks-crash-up-to-20-14113602.html"
-     },
-     {
-      "t": "Cupid shares hit 26% lower circuit on F&O debut",
-      "u": "https://www.moneycontrol.com/news/business/markets/cupid-shares-hit-10-lower-circuit-on-f-o-debut-14113542.html"
-     }
-    ],
+    "symbol": "ATHERENERG",
+    "name": "Ather Energy",
+    "mis": 5.0,
+    "match": "ather energy",
+    "text": "Laurus Labs shares plunge 9%, Ather Energy falls 3% after NSE places both under long-term ASM-I; wha...",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "LAURUSLABS",
+    "name": "Laurus Labs",
+    "mis": 5.0,
+    "match": "laurus labs",
+    "text": "Laurus Labs shares plunge 9%, Ather Energy falls 3% after NSE places both under long-term ASM-I; wha...",
+    "news": [],
     "also": ""
    },
    {
