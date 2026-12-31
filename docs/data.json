@@ -1,8 +1,19 @@
 {
- "checked": "2026-12-31T16:02+05:30",
+ "checked": "2026-12-31T16:49+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Oswal Pumps Ltd",
+   "symbol": "OSWALPUMPS",
+   "time": "2026-12-31T16:44+05:30",
+   "text": "As per attached intimation letter.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/39668554-1cfb-4ea2-8a76-2cbb11f37a92.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544418/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Subex Ltd",
    "symbol": "SUBEXLTD",
@@ -105,7 +116,7 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T16:02+05:30",
+  "found": "2026-12-31T16:49+05:30",
   "mentioned": 24,
   "items": [
    {
