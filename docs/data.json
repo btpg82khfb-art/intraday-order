@@ -1,8 +1,41 @@
 {
- "checked": "2026-12-30T16:36+05:30",
- "since": "2026-12-29T15:30+05:30",
+ "checked": "2026-12-31T07:16+05:30",
+ "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Amara Raja Energy & Mobility Ltd",
+   "symbol": "ARE&M",
+   "time": "2026-12-30T23:12+05:30",
+   "text": "Intimation",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd153b21-33f5-41f4-99ec-93922ba23c1e.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/500008/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Bajaj Steel Industries Ltd",
+   "symbol": "BAJAJST",
+   "time": "2026-12-30T18:04+05:30",
+   "text": "Pursuant to Regulation 30 of SEBI (LODR) Regulation, 2015, this is to inform you that the company has received an order valued at approximately INR 9.75 Crores from domestic client for the Design, Supply, Manufacturing, Transportation to site and Erection of PEB Works for Coal shed Project to be delivered over a period",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a7fcc34-8aa7-4924-bd0b-588021fe96a7.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/507944/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Pfizer Ltd",
+   "symbol": "PFIZER",
+   "time": "2026-12-30T17:04+05:30",
+   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/02081823-2080-40ec-9418-63795c55a85f.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/500680/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Moil Ltd",
    "symbol": "MOIL",
@@ -13,184 +46,144 @@
    "mis": 5.0,
    "news": [],
    "also": ""
-  },
-  {
-   "name": "Sudarshan Chemical Industries Ltd",
-   "symbol": "SUDARSCHEM",
-   "time": "2026-12-29T17:32+05:30",
-   "text": "Receipt of GST Order dated 29 December, 2026",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/993f2f2f-ad16-49e9-b85d-5ed89bff99f2.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/506655/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Schaeffler India Ltd",
-   "symbol": "SCHAEFFLER",
-   "time": "2026-12-29T16:46+05:30",
-   "text": "Intimation of receipt of Order",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/562b5e4d-0402-4e85-8f97-a585b869a64f.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/505790/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
   }
  ],
- "excluded": [
-  {
-   "name": "ARCL Organics Ltd",
-   "symbol": "ARCL",
-   "time": "2026-12-30T15:22+05:30",
-   "text": "Receipt of Final GST Adjudication Order dated 29.12.2026 from Directorate of Revenue Intelligence & Enforcement, Government of West Bengal.",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/989cfdae-a288-4be2-9766-65aaf29a4285.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543993/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "United Drilling Tools Ltd",
-   "symbol": "UNIDT",
-   "time": "2026-12-30T11:54+05:30",
-   "text": "Receipt of order from ONGC for supply of Side Pocket Mandrels and Gas Lift Valve",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/98d9639d-9d64-43c2-80d6-eeff446b829e.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/522014/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Rentomojo Ltd",
-   "symbol": "RENTOMOJO",
-   "time": "2026-12-29T17:31+05:30",
-   "text": "Intimation under Regulation 30 of SEBI (LODR) - Receipt of GST Order for FY 22-23",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/414d164b-1cc1-4d5a-8d4a-0bc5d3295316.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544915/",
-   "why": "Not allowed for intraday on Zerodha"
-  }
- ],
+ "excluded": [],
  "picks": {
-  "title": "Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December",
-  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html",
+  "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
+  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-30T16:36+05:30",
-  "mentioned": 19,
+  "found": "2026-12-31T07:16+05:30",
+  "mentioned": 14,
   "items": [
    {
-    "symbol": "JKCEMENT",
-    "name": "Jk Cement",
+    "symbol": "GALLANTT",
+    "name": "Gallantt Ispat",
     "mis": 5.0,
-    "match": "jk cement",
-    "text": "Stocks in Focus on December 30: Varroc Engineering, JK Cement, Jio Financial Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India",
+    "match": "gallantt ispat",
+    "text": "Stocks in Focus on December 31: Gallantt Ispat, JSW Energy, Tejas Networks Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "VARROC",
-    "name": "Varroc Engineering",
+    "symbol": "JSWENERGY",
+    "name": "Jsw Energy",
     "mis": 5.0,
-    "match": "varroc engineering",
-    "text": "Stocks in Focus on December 30: Varroc Engineering, JK Cement, Jio Financial Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "NLCINDIA",
-    "name": "Nlc India",
-    "mis": 5.0,
-    "match": "nlc india",
-    "text": "Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India Ashoka Buildcon, Interarch Building Solutions, Sagar Defence, Supreet Chemicals",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "PWL",
-    "name": "Physicswallah",
-    "mis": 5.0,
-    "match": "physicswallah",
-    "text": "Physicswallah, Dixon Technologies, Juniper Green Energy, NLC India Ashoka Buildcon, Interarch Building Solutions, Sagar Defence, Supreet Chemicals",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "ASHOKA",
-    "name": "Ashoka Buildcon",
-    "mis": 5.0,
-    "match": "ashoka buildcon",
-    "text": "Ashoka Buildcon, Interarch Building Solutions, Sagar Defence, Supreet Chemicals 50+ Live Trades a month",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "SJVN",
-    "name": "Sjvn",
-    "mis": 5.0,
-    "match": "SJVN",
-    "text": "Juniper Green Energy has signed a Power Purchase Agreement (PPA) with SJVN for a 300 MW hybrid power project.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "INDIGO",
-    "name": "Interglobe Aviation",
-    "mis": 5.0,
-    "match": "interglobe aviation",
-    "text": "InterGlobe Aviation IndiGo has announced plans to commence international flight services from Navi Mumbai International Airport (NMIA) on February 15 next year, starting with a direct flight to Kathmandu, according to a PTI report.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "VBL",
-    "name": "Varun Beverages",
-    "mis": 5.0,
-    "match": "varun beverages",
-    "text": "Varun Beverages Varun Beverages Holding (Zimbabwe), a joint venture company in Zimbabwe, has been voluntarily struck off.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "ITC",
-    "name": "Itc",
-    "mis": 5.0,
-    "match": "ITC",
-    "text": "ICICI Life Insurance has received an order from the Deputy Commissioner of State Tax, Maharashtra, upholding a tax demand of Rs 138.83 crore for FY23 due to the reversal of input tax credit (ITC) and a mismatch in ITC.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "RBLBANK",
-    "name": "Rbl Bank",
-    "mis": 5.0,
-    "match": "rbl bank",
-    "text": "RBL Bank The Assistant Commissioner of State Tax, Mumbai, has dropped the entire tax demand of Rs 173.08 crore, including interest and penalty, for FY23.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "DOLLAR",
-    "name": "Dollar Industries",
-    "mis": 2.0,
-    "match": "dollar industries",
-    "text": "Dollar Industries Promoter entity Dollar Holdings acquired 4 lakh shares, representing 0.7% of Dollar Industries' paid-up equity, for Rs 9.6 crore at Rs 240.05 apiece.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "IOC",
-    "name": "Indian Oil Corp",
-    "mis": 5.0,
-    "match": "indian oil",
-    "text": "Indian Oil Corporation Stock Trades Ex-Date for Rights",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "SAIL",
-    "name": "Steel Authority Of India",
-    "mis": 5.0,
-    "match": "SAIL",
-    "text": "SAIL",
+    "match": "jsw energy",
+    "text": "Stocks in Focus on December 31: Gallantt Ispat, JSW Energy, Tejas Networks Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB",
     "news": [
      {
-      "t": "Nifty Metal index falls for 4th day, crashes over 2%; SAIL, NALCO lead losses: Here's why",
-      "u": "https://www.moneycontrol.com/news/business/markets/nifty-metal-index-falls-for-4th-day-crashes-over-2-sail-nalco-lead-losses-here-s-why-14113860.html"
+      "t": "Karnataka signs Rs 19,200-crore JV deal with JSW Energy for 1,600 MW thermal power plant in Chhattisgarh",
+      "u": "https://www.moneycontrol.com/news/business/karnataka-signs-rs-19-200-crore-jv-deal-with-jsw-energy-for-1-600-mw-thermal-power-plant-in-chhattisgarh-14114076.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "TEJASNET",
+    "name": "Tejas Networks",
+    "mis": 5.0,
+    "match": "tejas networks",
+    "text": "Stocks in Focus on December 31: Gallantt Ispat, JSW Energy, Tejas Networks Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB",
+    "news": [
+     {
+      "t": "Buy Tejas Networks; target of Rs 1100: Emkay Global Financial",
+      "u": "https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "HEXT",
+    "name": "Hexaware Technologies",
+    "mis": 5.0,
+    "match": "hexaware technologies",
+    "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "STOVEKRAFT",
+    "name": "Stove Kraft",
+    "mis": 5.0,
+    "match": "stove kraft",
+    "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "ZYDUSLIFE",
+    "name": "Zydus Lifesciences",
+    "mis": 5.0,
+    "match": "zydus lifesciences",
+    "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "VRLLOG",
+    "name": "Vrl Logistics",
+    "mis": 5.0,
+    "match": "vrl logistics",
+    "text": "VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "GSFC",
+    "name": "Guj State Fert & Chem",
+    "mis": 5.0,
+    "match": "GSFC",
+    "text": "VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "IRFC",
+    "name": "Indian Railway Fin Corp L",
+    "mis": 5.0,
+    "match": "IRFC",
+    "text": "Indian Railway Finance Corporation (IRFC) has signed loan agreements worth Rs 8,000 crore with NTPC Mining Limited (NML) and Sinnar Thermal Power Limited (STPL), of which Rs 6,430 crore was disbursed on December 30.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "NTPC",
+    "name": "Ntpc",
+    "mis": 5.0,
+    "match": "NTPC",
+    "text": "Indian Railway Finance Corporation (IRFC) has signed loan agreements worth Rs 8,000 crore with NTPC Mining Limited (NML) and Sinnar Thermal Power Limited (STPL), of which Rs 6,430 crore was disbursed on December 30.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "BHEL",
+    "name": "Bhel",
+    "mis": 5.0,
+    "match": "BHEL",
+    "text": "Bharat Heavy Electricals (BHEL) has secured a Limited Notice to Proceed (LNTP) from Odisha Power Generation Corporation (OPGCL) for the main plant (BTG) package of IB Thermal Power Station Stage-III, Units 5 and 6 (2 × 660 MW).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "IRCON",
+    "name": "Ircon International",
+    "mis": 5.0,
+    "match": "ircon international",
+    "text": "IRCON International Rail Vikas Nigam",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam",
+    "mis": 5.0,
+    "match": "rail vikas nigam",
+    "text": "Rail Vikas Nigam Stock under F&O ban",
+    "news": [
+     {
+      "t": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
+      "u": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html"
      }
     ],
     "also": ""
