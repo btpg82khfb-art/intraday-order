@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T09:50+05:30",
+ "checked": "2026-12-31T10:45+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -53,8 +53,8 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T09:50+05:30",
-  "mentioned": 22,
+  "found": "2026-12-31T10:45+05:30",
+  "mentioned": 24,
   "items": [
    {
     "symbol": "GALLANTT",
@@ -86,7 +86,7 @@
       "u": "https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html"
      },
      {
-      "t": "Cyient DLM falls 2% after Macquarie maintains 'underperform'; Tejas Networks gains 3% on $77 million deal",
+      "t": "Buzzing Stocks: Cyient DLM falls 2% after Macquarie maintains 'underperform'; Tejas Networks gains 3% on $77 million deal",
       "u": "https://www.moneycontrol.com/news/business/stocks/cyient-dlm-falls-2-after-macquarie-maintains-underperform-tejas-networks-gains-3-on-77-million-deal-14110524.html"
      }
     ],
@@ -135,6 +135,52 @@
     "match": "GSFC",
     "text": "VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals 50+ Live Trades a month",
     "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "KEI",
+    "name": "Kei Industries",
+    "mis": 5.0,
+    "match": "kei industries",
+    "text": "Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus",
+    "news": [
+     {
+      "t": "Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus",
+      "u": "https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "HINDCOPPER",
+    "name": "Hindustan Copper",
+    "mis": 5.0,
+    "match": "hindustan copper",
+    "text": "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring",
+    "news": [
+     {
+      "t": "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring",
+      "u": "https://www.moneycontrol.com/news/business/markets/hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring-14114285.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank",
+    "mis": 5.0,
+    "match": "yes bank",
+    "text": "Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's S...",
+    "news": [
+     {
+      "t": "Is the SMBC deal the beginning of a new chapter for Yes Bank stakeholders?",
+      "u": "https://www.moneycontrol.com/news/business/moneycontrol-research/is-the-smbc-deal-the-beginning-of-a-new-chapter-for-yes-bank-stakeholders-14114251.html"
+     },
+     {
+      "t": "Yes Bank shares fall 6% after SMBC's Rs 53,180-crore investment proposal; Nomura flags earnings dilution",
+      "u": "https://www.moneycontrol.com/news/business/markets/yes-bank-shares-fall-6-after-smbc-s-rs-53-180-crore-investment-proposal-nomura-flags-earnings-dilution-14114234.html"
+     }
+    ],
     "also": ""
    },
    {
