@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T08:55+05:30",
+ "checked": "2026-12-31T09:50+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -53,7 +53,7 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T08:55+05:30",
+  "found": "2026-12-31T09:50+05:30",
   "mentioned": 22,
   "items": [
    {
@@ -86,8 +86,8 @@
       "u": "https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html"
      },
      {
-      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals flat to negative start; Stove Kraft, BHEL, Tejas Networks in focus",
-      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-31-12-2026-alpha-liveblog-14114157.html"
+      "t": "Cyient DLM falls 2% after Macquarie maintains 'underperform'; Tejas Networks gains 3% on $77 million deal",
+      "u": "https://www.moneycontrol.com/news/business/stocks/cyient-dlm-falls-2-after-macquarie-maintains-underperform-tejas-networks-gains-3-on-77-million-deal-14110524.html"
      }
     ],
     "also": ""
@@ -107,12 +107,7 @@
     "mis": 5.0,
     "match": "stove kraft",
     "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
-    "news": [
-     {
-      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals flat to negative start; Stove Kraft, BHEL, Tejas Networks in focus",
-      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-31-12-2026-alpha-liveblog-14114157.html"
-     }
-    ],
+    "news": [],
     "also": ""
    },
    {
@@ -166,12 +161,7 @@
     "mis": 5.0,
     "match": "BHEL",
     "text": "Bharat Heavy Electricals (BHEL) has secured a Limited Notice to Proceed (LNTP) from Odisha Power Generation Corporation (OPGCL) for the main plant (BTG) package of IB Thermal Power Station Stage-III, Units 5 and 6 (2 × 660 MW).",
-    "news": [
-     {
-      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals flat to negative start; Stove Kraft, BHEL, Tejas Networks in focus",
-      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-31-12-2026-alpha-liveblog-14114157.html"
-     }
-    ],
+    "news": [],
     "also": ""
    },
    {
@@ -243,12 +233,7 @@
     "mis": 5.0,
     "match": "rail vikas nigam",
     "text": "Rail Vikas Nigam Stock under F&O ban",
-    "news": [
-     {
-      "t": "Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December",
-      "u": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html"
-     }
-    ],
+    "news": [],
     "also": ""
    }
   ]
