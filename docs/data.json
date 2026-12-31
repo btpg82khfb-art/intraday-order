@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T14:28+05:30",
+ "checked": "2026-12-31T15:13+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -105,8 +105,8 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T14:28+05:30",
-  "mentioned": 25,
+  "found": "2026-12-31T15:14+05:30",
+  "mentioned": 24,
   "items": [
    {
     "symbol": "GALLANTT",
@@ -227,24 +227,6 @@
      {
       "t": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
       "u": "https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "CUPID",
-    "name": "Cupid",
-    "mis": 2.0,
-    "match": "cupid",
-    "text": "Cupid shares hit 28% lower circuit for second day, multibagger stock plunges 44% in just two session...",
-    "news": [
-     {
-      "t": "This Cupid put option soared 11,000% as stock crashes 28% on F&O debut",
-      "u": "https://www.moneycontrol.com/news/business/markets/this-cupid-put-option-soared-11-000-as-stock-crashes-28-on-f-o-debut-14113716.html"
-     },
-     {
-      "t": "Cupid hits 28% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
-      "u": "https://www.moneycontrol.com/news/business/markets/cupid-hits-20-lower-circuit-tfci-baazar-style-other-aditya-halwasiya-stocks-crash-up-to-20-14113602.html"
      }
     ],
     "also": ""
