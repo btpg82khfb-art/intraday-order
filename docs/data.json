@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T10:45+05:30",
+ "checked": "2026-12-31T11:31+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -53,8 +53,8 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T10:45+05:30",
-  "mentioned": 24,
+  "found": "2026-12-31T11:31+05:30",
+  "mentioned": 25,
   "items": [
    {
     "symbol": "GALLANTT",
@@ -138,6 +138,20 @@
     "also": ""
    },
    {
+    "symbol": "WAKEFIT",
+    "name": "Wakefit Innovations",
+    "mis": 5.0,
+    "match": "wakefit innovations",
+    "text": "Momentum Stocks: Sunlite Recycling, Wakefit Innovations, Indowind Energy gains up to 7% on buying mo...",
+    "news": [
+     {
+      "t": "Momentum Stocks: Sunlite Recycling, Wakefit Innovations, Indowind Energy gains up to 7% on buying momentum",
+      "u": "https://www.moneycontrol.com/news/business/markets/momentum-stocks-sunlite-recycling-wakefit-innovations-indowind-energy-gains-up-to-7-on-buying-momentum-14113585.html"
+     }
+    ],
+    "also": ""
+   },
+   {
     "symbol": "KEI",
     "name": "Kei Industries",
     "mis": 5.0,
@@ -147,38 +161,6 @@
      {
       "t": "Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus",
       "u": "https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "HINDCOPPER",
-    "name": "Hindustan Copper",
-    "mis": 5.0,
-    "match": "hindustan copper",
-    "text": "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring",
-    "news": [
-     {
-      "t": "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring",
-      "u": "https://www.moneycontrol.com/news/business/markets/hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring-14114285.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "YESBANK",
-    "name": "Yes Bank",
-    "mis": 5.0,
-    "match": "yes bank",
-    "text": "Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's S...",
-    "news": [
-     {
-      "t": "Is the SMBC deal the beginning of a new chapter for Yes Bank stakeholders?",
-      "u": "https://www.moneycontrol.com/news/business/moneycontrol-research/is-the-smbc-deal-the-beginning-of-a-new-chapter-for-yes-bank-stakeholders-14114251.html"
-     },
-     {
-      "t": "Yes Bank shares fall 6% after SMBC's Rs 53,180-crore investment proposal; Nomura flags earnings dilution",
-      "u": "https://www.moneycontrol.com/news/business/markets/yes-bank-shares-fall-6-after-smbc-s-rs-53-180-crore-investment-proposal-nomura-flags-earnings-dilution-14114234.html"
      }
     ],
     "also": ""
