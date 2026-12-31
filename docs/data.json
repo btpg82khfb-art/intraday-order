@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T13:41+05:30",
+ "checked": "2026-12-31T14:28+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -83,6 +83,15 @@
  ],
  "excluded": [
   {
+   "name": "Shemaroo Entertainment Ltd",
+   "symbol": "SHEMAROO",
+   "time": "2026-12-31T14:08+05:30",
+   "text": "Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/52566a58-4587-47b9-ab86-8e5d2de83fd6.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/538685/",
+   "why": "Not allowed for intraday on Zerodha"
+  },
+  {
    "name": "Icon Facilitators Ltd",
    "symbol": "ICON",
    "time": "2026-12-31T12:05+05:30",
@@ -96,7 +105,7 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T13:42+05:30",
+  "found": "2026-12-31T14:28+05:30",
   "mentioned": 25,
   "items": [
    {
@@ -227,7 +236,7 @@
     "name": "Cupid",
     "mis": 2.0,
     "match": "cupid",
-    "text": "Cupid shares hit 20% lower circuit for second day, multibagger stock plunges 38% in just two session...",
+    "text": "Cupid shares hit 28% lower circuit for second day, multibagger stock plunges 44% in just two session...",
     "news": [
      {
       "t": "This Cupid put option soared 11,000% as stock crashes 28% on F&O debut",
