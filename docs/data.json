@@ -1,8 +1,41 @@
 {
- "checked": "2026-12-31T12:36+05:30",
+ "checked": "2026-12-31T13:41+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Subex Ltd",
+   "symbol": "SUBEXLTD",
+   "time": "2026-12-31T13:20+05:30",
+   "text": "Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2e3d220a-e39b-4801-9b1b-1e0259ef2879.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/532348/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Data Patterns (India) Ltd",
+   "symbol": "DATAPATTNS",
+   "time": "2026-12-31T13:10+05:30",
+   "text": "Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that Data Patterns (India0 limited has recieved orders worth about Rs. 148.17 Crores from M/s. Electronics & Radar Development Establishment (LRDE) for procurement of Radar System. Please find th",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/61ff0d60-26f2-4fca-9cda-7a6fb976ba9d.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543428/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Subex Ltd",
+   "symbol": "SUBEXLTD",
+   "time": "2026-12-31T13:07+05:30",
+   "text": "Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ac468800-9332-462f-9ef2-7fa5fdbd457b.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/532348/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Amara Raja Energy & Mobility Ltd",
    "symbol": "ARE&M",
@@ -63,7 +96,7 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T12:36+05:30",
+  "found": "2026-12-31T13:42+05:30",
   "mentioned": 25,
   "items": [
    {
@@ -148,6 +181,48 @@
     "also": ""
    },
    {
+    "symbol": "TITAN",
+    "name": "Titan Company",
+    "mis": 5.0,
+    "match": "titan",
+    "text": "Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns",
+    "news": [
+     {
+      "t": "Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns",
+      "u": "https://www.moneycontrol.com/news/business/markets/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-14114448.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "BLUESTARCO",
+    "name": "Blue Star",
+    "mis": 5.0,
+    "match": "blue star",
+    "text": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
+    "news": [
+     {
+      "t": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
+      "u": "https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "VOLTAS",
+    "name": "Voltas",
+    "mis": 5.0,
+    "match": "voltas",
+    "text": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
+    "news": [
+     {
+      "t": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
+      "u": "https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html"
+     }
+    ],
+    "also": ""
+   },
+   {
     "symbol": "CUPID",
     "name": "Cupid",
     "mis": 2.0,
@@ -161,34 +236,6 @@
      {
       "t": "Cupid hits 28% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
       "u": "https://www.moneycontrol.com/news/business/markets/cupid-hits-20-lower-circuit-tfci-baazar-style-other-aditya-halwasiya-stocks-crash-up-to-20-14113602.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "UNITDSPR",
-    "name": "United Spirits",
-    "mis": 5.0,
-    "match": "united spirits",
-    "text": "United Spirits shares rise as govt slashes import duties on UK alcohol from Jan 1",
-    "news": [
-     {
-      "t": "United Spirits shares rise as govt slashes import duties on UK alcohol from Jan 1",
-      "u": "https://www.moneycontrol.com/news/business/markets/united-spirits-piccadily-agro-shares-gain-as-govt-slashes-import-duties-on-uk-alcohol-from-jan-1-14114340.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "WAKEFIT",
-    "name": "Wakefit Innovations",
-    "mis": 5.0,
-    "match": "wakefit innovations",
-    "text": "Momentum Stocks: Sunlite Recycling, Wakefit Innovations, Indowind Energy gains up to 7% on buying mo...",
-    "news": [
-     {
-      "t": "Momentum Stocks: Sunlite Recycling, Wakefit Innovations, Indowind Energy gains up to 7% on buying momentum",
-      "u": "https://www.moneycontrol.com/news/business/markets/momentum-stocks-sunlite-recycling-wakefit-innovations-indowind-energy-gains-up-to-7-on-buying-momentum-14113585.html"
      }
     ],
     "also": ""
