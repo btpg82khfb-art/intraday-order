@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T11:31+05:30",
+ "checked": "2026-12-31T12:36+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -48,12 +48,22 @@
    "also": ""
   }
  ],
- "excluded": [],
+ "excluded": [
+  {
+   "name": "Icon Facilitators Ltd",
+   "symbol": "ICON",
+   "time": "2026-12-31T12:05+05:30",
+   "text": "Intimation of Receipt of Order for Technical and Fire Manpower Services",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/96564603-27aa-45fd-a31b-7b50302c26ae.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544426/",
+   "why": "Not allowed for intraday on Zerodha"
+  }
+ ],
  "picks": {
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T11:31+05:30",
+  "found": "2026-12-31T12:36+05:30",
   "mentioned": 25,
   "items": [
    {
@@ -138,6 +148,38 @@
     "also": ""
    },
    {
+    "symbol": "CUPID",
+    "name": "Cupid",
+    "mis": 2.0,
+    "match": "cupid",
+    "text": "Cupid shares hit 20% lower circuit for second day, multibagger stock plunges 38% in just two session...",
+    "news": [
+     {
+      "t": "This Cupid put option soared 11,000% as stock crashes 28% on F&O debut",
+      "u": "https://www.moneycontrol.com/news/business/markets/this-cupid-put-option-soared-11-000-as-stock-crashes-28-on-f-o-debut-14113716.html"
+     },
+     {
+      "t": "Cupid hits 28% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
+      "u": "https://www.moneycontrol.com/news/business/markets/cupid-hits-20-lower-circuit-tfci-baazar-style-other-aditya-halwasiya-stocks-crash-up-to-20-14113602.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits",
+    "mis": 5.0,
+    "match": "united spirits",
+    "text": "United Spirits shares rise as govt slashes import duties on UK alcohol from Jan 1",
+    "news": [
+     {
+      "t": "United Spirits shares rise as govt slashes import duties on UK alcohol from Jan 1",
+      "u": "https://www.moneycontrol.com/news/business/markets/united-spirits-piccadily-agro-shares-gain-as-govt-slashes-import-duties-on-uk-alcohol-from-jan-1-14114340.html"
+     }
+    ],
+    "also": ""
+   },
+   {
     "symbol": "WAKEFIT",
     "name": "Wakefit Innovations",
     "mis": 5.0,
@@ -147,20 +189,6 @@
      {
       "t": "Momentum Stocks: Sunlite Recycling, Wakefit Innovations, Indowind Energy gains up to 7% on buying momentum",
       "u": "https://www.moneycontrol.com/news/business/markets/momentum-stocks-sunlite-recycling-wakefit-innovations-indowind-energy-gains-up-to-7-on-buying-momentum-14113585.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "KEI",
-    "name": "Kei Industries",
-    "mis": 5.0,
-    "match": "kei industries",
-    "text": "Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus",
-    "news": [
-     {
-      "t": "Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus",
-      "u": "https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html"
      }
     ],
     "also": ""
