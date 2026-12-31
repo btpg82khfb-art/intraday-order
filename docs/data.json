@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T08:00+05:30",
+ "checked": "2026-12-31T08:55+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -53,7 +53,7 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T08:01+05:30",
+  "found": "2026-12-31T08:55+05:30",
   "mentioned": 22,
   "items": [
    {
@@ -84,6 +84,10 @@
      {
       "t": "Buy Tejas Networks; target of Rs 1100: Emkay Global Financial",
       "u": "https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html"
+     },
+     {
+      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals flat to negative start; Stove Kraft, BHEL, Tejas Networks in focus",
+      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-31-12-2026-alpha-liveblog-14114157.html"
      }
     ],
     "also": ""
@@ -103,7 +107,12 @@
     "mis": 5.0,
     "match": "stove kraft",
     "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
-    "news": [],
+    "news": [
+     {
+      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals flat to negative start; Stove Kraft, BHEL, Tejas Networks in focus",
+      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-31-12-2026-alpha-liveblog-14114157.html"
+     }
+    ],
     "also": ""
    },
    {
@@ -157,7 +166,12 @@
     "mis": 5.0,
     "match": "BHEL",
     "text": "Bharat Heavy Electricals (BHEL) has secured a Limited Notice to Proceed (LNTP) from Odisha Power Generation Corporation (OPGCL) for the main plant (BTG) package of IB Thermal Power Station Stage-III, Units 5 and 6 (2 × 660 MW).",
-    "news": [],
+    "news": [
+     {
+      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals flat to negative start; Stove Kraft, BHEL, Tejas Networks in focus",
+      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-31-12-2026-alpha-liveblog-14114157.html"
+     }
+    ],
     "also": ""
    },
    {
