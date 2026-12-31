@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T07:16+05:30",
+ "checked": "2026-12-31T08:00+05:30",
  "since": "2026-12-30T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -53,8 +53,8 @@
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
   "published": null,
-  "found": "2026-12-31T07:16+05:30",
-  "mentioned": 14,
+  "found": "2026-12-31T08:01+05:30",
+  "mentioned": 22,
   "items": [
    {
     "symbol": "GALLANTT",
@@ -71,12 +71,7 @@
     "mis": 5.0,
     "match": "jsw energy",
     "text": "Stocks in Focus on December 31: Gallantt Ispat, JSW Energy, Tejas Networks Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB",
-    "news": [
-     {
-      "t": "Karnataka signs Rs 19,200-crore JV deal with JSW Energy for 1,600 MW thermal power plant in Chhattisgarh",
-      "u": "https://www.moneycontrol.com/news/business/karnataka-signs-rs-19-200-crore-jv-deal-with-jsw-energy-for-1-600-mw-thermal-power-plant-in-chhattisgarh-14114076.html"
-     }
-    ],
+    "news": [],
     "also": ""
    },
    {
@@ -162,6 +157,60 @@
     "mis": 5.0,
     "match": "BHEL",
     "text": "Bharat Heavy Electricals (BHEL) has secured a Limited Notice to Proceed (LNTP) from Odisha Power Generation Corporation (OPGCL) for the main plant (BTG) package of IB Thermal Power Station Stage-III, Units 5 and 6 (2 × 660 MW).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank",
+    "mis": 5.0,
+    "match": "icici bank",
+    "text": "ICICI Bank The CGST Authority, Mumbai, has upheld a tax demand of Rs 229.14 crore, as outlined in a show-cause notice issued in October 2026, along with applicable interest and penalties. The demand relates to services provided by the bank to customers maintaining specified minimum balances in their",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints",
+    "mis": 5.0,
+    "match": "asian paints",
+    "text": "Asian Paints Asian Paints has received a tax demand order of Rs 109.56 crore, along with applicable interest and a penalty of Rs 10.95 crore, from the Additional Commissioner of Central Tax, Karnataka, for FY23. The demand relates to the excess availment of input tax credit (ITC).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "ITC",
+    "name": "Itc",
+    "mis": 5.0,
+    "match": "ITC",
+    "text": "Asian Paints has received a tax demand order of Rs 109.56 crore, along with applicable interest and a penalty of Rs 10.95 crore, from the Additional Commissioner of Central Tax, Karnataka, for FY23. The demand relates to the excess availment of input tax credit (ITC).",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "RBLBANK",
+    "name": "Rbl Bank",
+    "mis": 5.0,
+    "match": "rbl bank",
+    "text": "RBL Bank The Assistant Commissioner of State Tax, Delhi, has dropped the entire tax demand of Rs 164.13 crore against RBL Bank for FY23.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "DIVISLAB",
+    "name": "Divi S Laboratories",
+    "mis": 5.0,
+    "match": "divi s laboratories",
+    "text": "Divi's Laboratories Societe Generale has acquired 75,000 equity shares worth Rs 94.91 crore from Morgan Stanley Asia Singapore Pte at Rs 12,655.97 per share.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "HAPPYFORGE",
+    "name": "Happy Forgings",
+    "mis": 5.0,
+    "match": "happy forgings",
+    "text": "Happy Forgings HDFC Mutual Fund has acquired 18.75 lakh shares worth Rs 325.31 crore in Happy Forgings, however, SBI Mutual Fund sold 23.66 lakh shares worth Rs 410.5 crore at Rs 1,735 per share.",
     "news": [],
     "also": ""
    },
