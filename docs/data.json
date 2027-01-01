@@ -1,8 +1,19 @@
 {
- "checked": "2027-01-01T13:01+05:30",
+ "checked": "2027-01-01T13:58+05:30",
  "since": "2026-12-31T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Canara HSBC Life Insurance Company Ltd",
+   "symbol": "CANHLIFE",
+   "time": "2027-01-01T13:05+05:30",
+   "text": "Disclosure under Regulation 30 and 51 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9cb2eaab-b107-4af5-9448-d1c64f4b1809.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544583/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Subex Ltd",
    "symbol": "SUBEXLTD",
@@ -90,8 +101,8 @@
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html",
   "published": null,
-  "found": "2027-01-01T13:02+05:30",
-  "mentioned": 24,
+  "found": "2027-01-01T13:58+05:30",
+  "mentioned": 21,
   "items": [
    {
     "symbol": "CUPID",
@@ -193,89 +204,43 @@
     "also": ""
    },
    {
-    "symbol": "APLLTD",
-    "name": "Alembic Pharma",
+    "symbol": "ZYDUSWELL",
+    "name": "Zydus Wellness",
     "mis": 5.0,
-    "match": "alembic pharma",
-    "text": "Alembic Pharma shares gain over 1% on USFDA tentative nod for breast cancer drug with $3 billion mar...",
+    "match": "zydus wellness",
+    "text": "Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth SG Finserve shares rise up to 4% as Q3 loan book jumps 88% YoY",
     "news": [
      {
-      "t": "Alembic Pharma shares gain over 1% on USFDA tentative nod for breast cancer drug with $3 billion market",
-      "u": "https://www.moneycontrol.com/news/business/stocks/alembic-pharma-shares-gain-over-1-on-usfda-tentative-nod-for-breast-cancer-drug-with-3-billion-market-14114964.html"
+      "t": "Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth",
+      "u": "https://www.moneycontrol.com/news/business/markets/zydus-wellness-shares-rise-up-to-6-as-motilal-oswal-upbeat-on-long-term-growth-14114990.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "EICHERMOT",
-    "name": "Eicher Motors",
+    "symbol": "SGFIN",
+    "name": "Sg Finserve",
     "mis": 5.0,
-    "match": "eicher motors",
-    "text": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
+    "match": "sg finserve",
+    "text": "SG Finserve shares rise up to 4% as Q3 loan book jumps 88% YoY Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why",
     "news": [
      {
-      "t": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in 2027",
-      "u": "https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html"
-     },
-     {
-      "t": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?",
-      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html"
+      "t": "SG Finserve shares rise up to 4% as Q3 loan book jumps 88% YoY",
+      "u": "https://www.moneycontrol.com/news/business/markets/sg-finserve-shares-rise-up-to-4-as-q3-loan-book-jumps-88-yoy-14114977.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "M&M",
-    "name": "Mahindra & Mahindra",
+    "symbol": "SWIGGY",
+    "name": "Swiggy",
     "mis": 5.0,
-    "match": "M&M",
-    "text": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
+    "match": "swiggy",
+    "text": "Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why",
     "news": [
      {
-      "t": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in 2027",
-      "u": "https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "PETRONET",
-    "name": "Petronet Lng",
-    "mis": 5.0,
-    "match": "petronet lng",
-    "text": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
-    "news": [
-     {
-      "t": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
-      "u": "https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "BPCL",
-    "name": "Bharat Petroleum Corp  Lt",
-    "mis": 5.0,
-    "match": "BPCL",
-    "text": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
-    "news": [
-     {
-      "t": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
-      "u": "https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "GAIL",
-    "name": "Gail (India)",
-    "mis": 5.0,
-    "match": "GAIL",
-    "text": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
-    "news": [
-     {
-      "t": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
-      "u": "https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html"
+      "t": "Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why",
+      "u": "https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html"
      }
     ],
     "also": ""
