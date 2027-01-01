@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T14:46+05:30",
+ "checked": "2027-01-01T15:29+05:30",
  "since": "2026-12-31T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -110,8 +110,8 @@
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html",
   "published": null,
-  "found": "2027-01-01T14:48+05:30",
-  "mentioned": 21,
+  "found": "2027-01-01T15:30+05:30",
+  "mentioned": 23,
   "items": [
    {
     "symbol": "CUPID",
@@ -213,43 +213,71 @@
     "also": ""
    },
    {
+    "symbol": "VEDL",
+    "name": "Vedanta",
+    "mis": 5.0,
+    "match": "vedanta",
+    "text": "Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger sto...",
+    "news": [
+     {
+      "t": "Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger stocks rally up to 6.5%",
+      "u": "https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-gains-marginally-as-rs-3-400-crore-buyback-opens-today-other-vedanta-demerger-stocks-rally-up-to-6-5-14115018.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India",
+    "mis": 5.0,
+    "match": "coal india",
+    "text": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+    "news": [
+     {
+      "t": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+      "u": "https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "KPIGREEN",
+    "name": "Kpi Green Energy",
+    "mis": 5.0,
+    "match": "kpi green energy",
+    "text": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+    "news": [
+     {
+      "t": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+      "u": "https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "NTPC",
+    "name": "Ntpc",
+    "mis": 5.0,
+    "match": "NTPC",
+    "text": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+    "news": [
+     {
+      "t": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+      "u": "https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html"
+     }
+    ],
+    "also": ""
+   },
+   {
     "symbol": "ZYDUSWELL",
     "name": "Zydus Wellness",
     "mis": 5.0,
     "match": "zydus wellness",
-    "text": "Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth SG Finserve shares rise up to 4% as Q3 loan book jumps 88% YoY",
+    "text": "Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth The company also expects to comfortably exceed its FY27 annual guidance of Rs 880 crore in revenue from operations and Rs 275 crore in PAT.",
     "news": [
      {
       "t": "Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth",
       "u": "https://www.moneycontrol.com/news/business/markets/zydus-wellness-shares-rise-up-to-6-as-motilal-oswal-upbeat-on-long-term-growth-14114990.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "SGFIN",
-    "name": "Sg Finserve",
-    "mis": 5.0,
-    "match": "sg finserve",
-    "text": "SG Finserve shares rise up to 4% as Q3 loan book jumps 88% YoY Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why",
-    "news": [
-     {
-      "t": "SG Finserve shares rise up to 4% as Q3 loan book jumps 88% YoY",
-      "u": "https://www.moneycontrol.com/news/business/markets/sg-finserve-shares-rise-up-to-4-as-q3-loan-book-jumps-88-yoy-14114977.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "SWIGGY",
-    "name": "Swiggy",
-    "mis": 5.0,
-    "match": "swiggy",
-    "text": "Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why",
-    "news": [
-     {
-      "t": "Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why",
-      "u": "https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html"
      }
     ],
     "also": ""
