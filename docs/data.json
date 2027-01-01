@@ -1,8 +1,57 @@
 {
- "checked": "2026-12-31T16:49+05:30",
- "since": "2026-12-30T15:30+05:30",
+ "checked": "2027-01-01T07:23+05:30",
+ "since": "2026-12-31T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Sasken Technologies Ltd",
+   "symbol": "SASKEN",
+   "time": "2026-12-31T23:57+05:30",
+   "text": "We hereby inform you that the Company has received an adjudication order dated December 31, 2026, issued by the Deputy Commissioner of Commercial Taxes, Bengaluru, under Section 73 of the applicable GST Acts, 2017.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72f75a7b-63f6-47d7-ab0b-7881e3f37b8c.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/532663/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "RailTel Corporation of India Ltd",
+   "symbol": "RAILTEL",
+   "time": "2026-12-31T20:01+05:30",
+   "text": "New Order Received",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/564416a5-0cce-413f-87e9-f9babdc45adc.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/543265/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
+  {
+   "name": "Bajel Projects Ltd",
+   "symbol": "BAJEL",
+   "time": "2026-12-31T19:04+05:30",
+   "text": "Announcement under Regulation 30 (LODR) - Bagging of Award",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0609f660-15f7-4278-a139-b8777a8ba19c.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/544042/",
+   "mis": 5.0,
+   "news": [
+    {
+     "t": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
+     "u": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html"
+    }
+   ],
+   "also": "Also in Moneycontrol picks"
+  },
+  {
+   "name": "Sharda Motor Industries Ltd",
+   "symbol": "SHARDAMOTR",
+   "time": "2026-12-31T18:46+05:30",
+   "text": "Intimation of Order Received from GST Authority",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a590d546-3e96-48a9-8d73-393c8f2e9d3c.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/535602/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Oswal Pumps Ltd",
    "symbol": "OSWALPUMPS",
@@ -13,331 +62,131 @@
    "mis": 5.0,
    "news": [],
    "also": ""
-  },
-  {
-   "name": "Subex Ltd",
-   "symbol": "SUBEXLTD",
-   "time": "2026-12-31T13:20+05:30",
-   "text": "Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2e3d220a-e39b-4801-9b1b-1e0259ef2879.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/532348/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Data Patterns (India) Ltd",
-   "symbol": "DATAPATTNS",
-   "time": "2026-12-31T13:10+05:30",
-   "text": "Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that Data Patterns (India0 limited has recieved orders worth about Rs. 148.17 Crores from M/s. Electronics & Radar Development Establishment (LRDE) for procurement of Radar System. Please find th",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/61ff0d60-26f2-4fca-9cda-7a6fb976ba9d.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/543428/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Subex Ltd",
-   "symbol": "SUBEXLTD",
-   "time": "2026-12-31T13:07+05:30",
-   "text": "Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ac468800-9332-462f-9ef2-7fa5fdbd457b.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/532348/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Amara Raja Energy & Mobility Ltd",
-   "symbol": "ARE&M",
-   "time": "2026-12-30T23:12+05:30",
-   "text": "Intimation",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd153b21-33f5-41f4-99ec-93922ba23c1e.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/500008/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Bajaj Steel Industries Ltd",
-   "symbol": "BAJAJST",
-   "time": "2026-12-30T18:04+05:30",
-   "text": "Pursuant to Regulation 30 of SEBI (LODR) Regulation, 2015, this is to inform you that the company has received an order valued at approximately INR 9.75 Crores from domestic client for the Design, Supply, Manufacturing, Transportation to site and Erection of PEB Works for Coal shed Project to be delivered over a period",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a7fcc34-8aa7-4924-bd0b-588021fe96a7.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/507944/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Pfizer Ltd",
-   "symbol": "PFIZER",
-   "time": "2026-12-30T17:04+05:30",
-   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/02081823-2080-40ec-9418-63795c55a85f.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/500680/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
-  },
-  {
-   "name": "Moil Ltd",
-   "symbol": "MOIL",
-   "time": "2026-12-30T16:04+05:30",
-   "text": "Tax Demand from IT Department",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c6db55c6-461a-4ea1-8efb-78bbbddff12e.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/533286/",
-   "mis": 5.0,
-   "news": [],
-   "also": ""
   }
  ],
  "excluded": [
   {
-   "name": "Shemaroo Entertainment Ltd",
-   "symbol": "SHEMAROO",
-   "time": "2026-12-31T14:08+05:30",
-   "text": "Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/52566a58-4587-47b9-ab86-8e5d2de83fd6.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/538685/",
-   "why": "Not allowed for intraday on Zerodha"
-  },
-  {
-   "name": "Icon Facilitators Ltd",
-   "symbol": "ICON",
-   "time": "2026-12-31T12:05+05:30",
-   "text": "Intimation of Receipt of Order for Technical and Fire Manpower Services",
-   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/96564603-27aa-45fd-a31b-7b50302c26ae.pdf",
-   "bse": "https://www.bseindia.com/stock-share-price/x/y/544426/",
+   "name": "Captain Polyplast Ltd",
+   "symbol": "CPL",
+   "time": "2026-12-31T18:10+05:30",
+   "text": "Company has received order worth Rs. 11.7 Crore from Maharastra State Electricity Distribution Company Limited for 500 SPWPS. Press release for the same attached herewith.",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d2af094d-f821-4bbe-8732-0c6a2d501744.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/536974/",
    "why": "Not allowed for intraday on Zerodha"
   }
  ],
  "picks": {
-  "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December",
-  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html",
+  "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
+  "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html",
   "published": null,
-  "found": "2026-12-31T16:49+05:30",
-  "mentioned": 24,
+  "found": "2027-01-01T07:24+05:30",
+  "mentioned": 12,
   "items": [
    {
-    "symbol": "GALLANTT",
-    "name": "Gallantt Ispat",
-    "mis": 5.0,
-    "match": "gallantt ispat",
-    "text": "Stocks in Focus on December 31: Gallantt Ispat, JSW Energy, Tejas Networks Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB",
+    "symbol": "CUPID",
+    "name": "Cupid",
+    "mis": 2.0,
+    "match": "cupid",
+    "text": "Stocks in Focus on January 1: Kilburn Engineering, Cupid, Ion Exchange India Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "JSWENERGY",
-    "name": "Jsw Energy",
+    "symbol": "IONEXCHANG",
+    "name": "Ion Exchange (India)",
     "mis": 5.0,
-    "match": "jsw energy",
-    "text": "Stocks in Focus on December 31: Gallantt Ispat, JSW Energy, Tejas Networks Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB",
+    "match": "ion exchange india",
+    "text": "Stocks in Focus on January 1: Kilburn Engineering, Cupid, Ion Exchange India Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "TEJASNET",
-    "name": "Tejas Networks",
+    "symbol": "KLBRENG-B",
+    "name": "Kilburn Engineering",
     "mis": 5.0,
-    "match": "tejas networks",
-    "text": "Stocks in Focus on December 31: Gallantt Ispat, JSW Energy, Tejas Networks Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB",
-    "news": [
-     {
-      "t": "Buy Tejas Networks; target of Rs 1100: Emkay Global Financial",
-      "u": "https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html"
-     },
-     {
-      "t": "Buzzing Stocks: Cyient DLM falls 2% after Macquarie maintains 'underperform'; Tejas Networks gains 3% on $77 million deal",
-      "u": "https://www.moneycontrol.com/news/business/stocks/cyient-dlm-falls-2-after-macquarie-maintains-underperform-tejas-networks-gains-3-on-77-million-deal-14110524.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "HEXT",
-    "name": "Hexaware Technologies",
-    "mis": 5.0,
-    "match": "hexaware technologies",
-    "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
+    "match": "kilburn engineering",
+    "text": "Stocks in Focus on January 1: Kilburn Engineering, Cupid, Ion Exchange India Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
     "news": [],
     "also": ""
    },
    {
-    "symbol": "STOVEKRAFT",
-    "name": "Stove Kraft",
+    "symbol": "BAJEL",
+    "name": "Bajel Projects",
     "mis": 5.0,
-    "match": "stove kraft",
-    "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
+    "match": "bajel projects",
+    "text": "Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
     "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "ZYDUSLIFE",
-    "name": "Zydus Lifesciences",
-    "mis": 5.0,
-    "match": "zydus lifesciences",
-    "text": "Stove Kraft, Hexaware Technologies, Zydus Lifesciences, Utkarsh SFB VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "VRLLOG",
-    "name": "Vrl Logistics",
-    "mis": 5.0,
-    "match": "vrl logistics",
-    "text": "VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals 50+ Live Trades a month",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "GSFC",
-    "name": "Guj State Fert & Chem",
-    "mis": 5.0,
-    "match": "GSFC",
-    "text": "VRL Logistics, Waaree Renewable Technologies, GSFC,Bharat Heavy Electricals 50+ Live Trades a month",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "TITAN",
-    "name": "Titan Company",
-    "mis": 5.0,
-    "match": "titan",
-    "text": "Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns",
-    "news": [
-     {
-      "t": "Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns",
-      "u": "https://www.moneycontrol.com/news/business/markets/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-14114448.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "BLUESTARCO",
-    "name": "Blue Star",
-    "mis": 5.0,
-    "match": "blue star",
-    "text": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
-    "news": [
-     {
-      "t": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
-      "u": "https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "VOLTAS",
-    "name": "Voltas",
-    "mis": 5.0,
-    "match": "voltas",
-    "text": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
-    "news": [
-     {
-      "t": "Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns",
-      "u": "https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html"
-     }
-    ],
-    "also": ""
-   },
-   {
-    "symbol": "IRFC",
-    "name": "Indian Railway Fin Corp L",
-    "mis": 5.0,
-    "match": "IRFC",
-    "text": "Indian Railway Finance Corporation (IRFC) has signed loan agreements worth Rs 8,000 crore with NTPC Mining Limited (NML) and Sinnar Thermal Power Limited (STPL), of which Rs 6,430 crore was disbursed on December 30.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "NTPC",
-    "name": "Ntpc",
-    "mis": 5.0,
-    "match": "NTPC",
-    "text": "Indian Railway Finance Corporation (IRFC) has signed loan agreements worth Rs 8,000 crore with NTPC Mining Limited (NML) and Sinnar Thermal Power Limited (STPL), of which Rs 6,430 crore was disbursed on December 30.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "BHEL",
-    "name": "Bhel",
-    "mis": 5.0,
-    "match": "BHEL",
-    "text": "Bharat Heavy Electricals (BHEL) has secured a Limited Notice to Proceed (LNTP) from Odisha Power Generation Corporation (OPGCL) for the main plant (BTG) package of IB Thermal Power Station Stage-III, Units 5 and 6 (2 × 660 MW).",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "ICICIBANK",
-    "name": "Icici Bank",
-    "mis": 5.0,
-    "match": "icici bank",
-    "text": "ICICI Bank The CGST Authority, Mumbai, has upheld a tax demand of Rs 229.14 crore, as outlined in a show-cause notice issued in October 2026, along with applicable interest and penalties. The demand relates to services provided by the bank to customers maintaining specified minimum balances in their",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "ASIANPAINT",
-    "name": "Asian Paints",
-    "mis": 5.0,
-    "match": "asian paints",
-    "text": "Asian Paints Asian Paints has received a tax demand order of Rs 109.56 crore, along with applicable interest and a penalty of Rs 10.95 crore, from the Additional Commissioner of Central Tax, Karnataka, for FY23. The demand relates to the excess availment of input tax credit (ITC).",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "ITC",
-    "name": "Itc",
-    "mis": 5.0,
-    "match": "ITC",
-    "text": "Asian Paints has received a tax demand order of Rs 109.56 crore, along with applicable interest and a penalty of Rs 10.95 crore, from the Additional Commissioner of Central Tax, Karnataka, for FY23. The demand relates to the excess availment of input tax credit (ITC).",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "RBLBANK",
-    "name": "Rbl Bank",
-    "mis": 5.0,
-    "match": "rbl bank",
-    "text": "RBL Bank The Assistant Commissioner of State Tax, Delhi, has dropped the entire tax demand of Rs 164.13 crore against RBL Bank for FY23.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "DIVISLAB",
-    "name": "Divi S Laboratories",
-    "mis": 5.0,
-    "match": "divi s laboratories",
-    "text": "Divi's Laboratories Societe Generale has acquired 75,000 equity shares worth Rs 94.91 crore from Morgan Stanley Asia Singapore Pte at Rs 12,655.97 per share.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "HAPPYFORGE",
-    "name": "Happy Forgings",
-    "mis": 5.0,
-    "match": "happy forgings",
-    "text": "Happy Forgings HDFC Mutual Fund has acquired 18.75 lakh shares worth Rs 325.31 crore in Happy Forgings, however, SBI Mutual Fund sold 23.66 lakh shares worth Rs 410.5 crore at Rs 1,735 per share.",
-    "news": [],
-    "also": ""
-   },
-   {
-    "symbol": "IRCON",
-    "name": "Ircon International",
-    "mis": 5.0,
-    "match": "ircon international",
-    "text": "IRCON International Rail Vikas Nigam",
-    "news": [],
-    "also": ""
+    "also": "Also a BSE order win"
    },
    {
     "symbol": "RVNL",
     "name": "Rail Vikas Nigam",
     "mis": 5.0,
     "match": "rail vikas nigam",
-    "text": "Rail Vikas Nigam Stock under F&O ban",
+    "text": "Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "WIPRO",
+    "name": "Wipro",
+    "mis": 5.0,
+    "match": "wipro",
+    "text": "Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
+    "news": [
+     {
+      "t": "Reduce Wipro; target of Rs 410: ICICI Securities",
+      "u": "https://www.moneycontrol.com/news/recommendations/reduce-wipro-targetrs-410-icici-securities_17531461.html"
+     },
+     {
+      "t": "Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahindra Logistics, IndusInd Bank and others",
+      "u": "https://www.moneycontrol.com/news/buzzing-stocks/buzzing-stocks-wipro-reliance-psp-projects-bajaj-electricals-hero-motocorp-tcp-mahindra-logistics-indusind-bankothers_17530561.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro",
+    "mis": 5.0,
+    "match": "larsen and toubro",
+    "text": "NCC, Lupin, Larsen and Toubro, Indian Railway Catering and Tourism Corporation 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "LUPIN",
+    "name": "Lupin",
+    "mis": 5.0,
+    "match": "lupin",
+    "text": "NCC, Lupin, Larsen and Toubro, Indian Railway Catering and Tourism Corporation 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "NCC",
+    "name": "Ncc",
+    "mis": 5.0,
+    "match": "NCC",
+    "text": "NCC, Lupin, Larsen and Toubro, Indian Railway Catering and Tourism Corporation 50+ Live Trades a month",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corp.",
+    "mis": 5.0,
+    "match": "power grid",
+    "text": "Bajel Projects has secured a mega order worth more than Rs 350 crore from Power Grid Corporation for the construction of a 400 kV transmission line in Karnataka.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "KAMAHOLD",
+    "name": "Kama Holdings",
+    "mis": 5.0,
+    "match": "kama holdings",
+    "text": "Kama Holdings Stock under F&O ban",
     "news": [],
     "also": ""
    }
