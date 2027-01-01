@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T10:53+05:30",
+ "checked": "2027-01-01T11:48+05:30",
  "since": "2026-12-31T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -79,7 +79,7 @@
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html",
   "published": null,
-  "found": "2027-01-01T10:54+05:30",
+  "found": "2027-01-01T11:48+05:30",
   "mentioned": 21,
   "items": [
    {
@@ -90,12 +90,12 @@
     "text": "Stocks in Focus on January 1: Kilburn Engineering, Cupid, Ion Exchange India Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
     "news": [
      {
-      "t": "Q3 business update impact: Cupid shares hit 15% upper circuit after falling 48% in two sessions",
-      "u": "https://www.moneycontrol.com/news/business/markets/massive-recovery-cupid-shares-rise-23-from-day-s-low-after-strong-q3-business-update-14114869.html"
+      "t": "Cupid rallies 18% after two-day rout, but these Aditya Halwasiya-linked stocks remain locked in lower circuits",
+      "u": "https://www.moneycontrol.com/news/business/markets/cupid-shares-rally-18-after-two-day-rout-tfci-baazar-style-other-halwasiya-stocks-remain-locked-in-lower-circuits-14114877.html"
      },
      {
-      "t": "Cupid shares rally 18% after two-day rout; TFCI, Baazar Style, other Halwasiya stocks remain locked in lower circuits",
-      "u": "https://www.moneycontrol.com/news/business/markets/cupid-shares-rally-18-after-two-day-rout-tfci-baazar-style-other-halwasiya-stocks-remain-locked-in-lower-circuits-14114877.html"
+      "t": "Q3 business update impact: Cupid shares hit 15% upper circuit after falling 48% in two sessions",
+      "u": "https://www.moneycontrol.com/news/business/markets/massive-recovery-cupid-shares-rise-23-from-day-s-low-after-strong-q3-business-update-14114869.html"
      }
     ],
     "also": ""
@@ -186,51 +186,43 @@
     "name": "Infosys",
     "mis": 5.0,
     "match": "infosys",
-    "text": "IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming larg...",
+    "text": "Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick",
     "news": [
      {
       "t": "Accumulate Infosys; target of Rs 1531: KR Choksey",
       "u": "https://www.moneycontrol.com/news/recommendations/accumulate-infosys-targetrs-1531-kr-choksey_17531411.html"
      },
      {
-      "t": "IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps",
-      "u": "https://www.moneycontrol.com/news/business/stocks/it-q3-earnings-preview-nomura-expects-infosys-to-cut-fy27-guidance-sees-midcaps-outperforming-largecaps-14114907.html"
+      "t": "Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick",
+      "u": "https://www.moneycontrol.com/news/business/stocks/infosys-sees-400-billion-ai-opportunity-by-2030-remains-nomura-s-top-largecap-it-pick-14114928.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "YESBANK",
-    "name": "Yes Bank",
+    "symbol": "DELHIVERY",
+    "name": "Delhivery",
     "mis": 5.0,
-    "match": "yes bank",
-    "text": "Yes Bank shares gain nearly 3% as Nomura sees growth potential in SMBC's proposed acquisition",
+    "match": "delhivery",
+    "text": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; ch...",
     "news": [
      {
-      "t": "Is the SMBC deal the beginning of a new chapter for Yes Bank stakeholders?",
-      "u": "https://www.moneycontrol.com/news/business/moneycontrol-research/is-the-smbc-deal-the-beginning-of-a-new-chapter-for-yes-bank-stakeholders-14114251.html"
-     },
-     {
-      "t": "Yes Bank shares fall 6% after SMBC's Rs 53,180-crore investment proposal; Nomura flags earnings dilution",
-      "u": "https://www.moneycontrol.com/news/business/markets/yes-bank-shares-fall-6-after-smbc-s-rs-53-180-crore-investment-proposal-nomura-flags-earnings-dilution-14114234.html"
+      "t": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; check ratings",
+      "u": "https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "PATANJALI",
-    "name": "Patanjali Foods",
+    "symbol": "MEESHO",
+    "name": "Meesho",
     "mis": 5.0,
-    "match": "patanjali foods",
-    "text": "Patanjali Foods shares rise over 3%, recover from 7.5% intraday fall ahead of board meeting on buyba...",
+    "match": "meesho",
+    "text": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; ch...",
     "news": [
      {
-      "t": "Patanjali Foods shares rise over 3%, recover from 7.5% intraday fall ahead of board meeting on buyback",
-      "u": "https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-rise-over-3-recover-from-7-5-intraday-fall-ahead-of-board-meeting-on-buyback-14114882.html"
-     },
-     {
-      "t": "Patanjali Foods shares crash 26% ahead of board meeting on Jan 4; here’s what investors should do",
-      "u": "https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-crash-record-30-ahead-of-board-meeting-on-jan-4-here-s-what-investors-should-do-14113691.html"
+      "t": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; check ratings",
+      "u": "https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html"
      }
     ],
     "also": ""
