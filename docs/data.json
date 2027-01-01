@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T07:23+05:30",
+ "checked": "2027-01-01T08:09+05:30",
  "since": "2026-12-31T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -79,8 +79,8 @@
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html",
   "published": null,
-  "found": "2027-01-01T07:24+05:30",
-  "mentioned": 12,
+  "found": "2027-01-01T08:09+05:30",
+  "mentioned": 18,
   "items": [
    {
     "symbol": "CUPID",
@@ -178,6 +178,60 @@
     "mis": 5.0,
     "match": "power grid",
     "text": "Bajel Projects has secured a mega order worth more than Rs 350 crore from Power Grid Corporation for the construction of a 400 kV transmission line in Karnataka.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank",
+    "mis": 5.0,
+    "match": "axis bank",
+    "text": "Axis Bank Axis Bank has extended the timelines for future arrangements with Max Financial Services concerning Axis Max Life Insurance by one year, without requiring any further action from the parties.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "IIFLCAPS",
+    "name": "Iifl Capital Services",
+    "mis": 5.0,
+    "match": "iifl capital services",
+    "text": "IIFL Capital Services The Board of Directors has approved the redesignation of R Venkataraman from Managing Director to Joint Managing Director of IIFL Capital Services for the period from January 1, 2027, to March 31, 2027. Accordingly, R Venkataraman will cease to hold office as Joint Managing Dir",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "IIFL",
+    "name": "Iifl Finance",
+    "mis": 5.0,
+    "match": "IIFL",
+    "text": "IIFL Capital Services The Board of Directors has approved the redesignation of R Venkataraman from Managing Director to Joint Managing Director of IIFL Capital Services for the period from January 1, 2027, to March 31, 2027. Accordingly, R Venkataraman will cease to hold office as Joint Managing Dir",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "AMBUJACEM",
+    "name": "Ambuja Cements",
+    "mis": 5.0,
+    "match": "ambuja cements",
+    "text": "Ambuja Cements Ambuja Cements has announced the commissioning of a 1.2 million tonnes per annum (MTPA) brownfield expansion of its cement grinding unit at Bathinda, Punjab, and a 2.00 MTPA greenfield expansion of its cement production capacity at Jodhpur, Rajasthan.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "DIVISLAB",
+    "name": "Divi S Laboratories",
+    "mis": 5.0,
+    "match": "divi s laboratories",
+    "text": "Societe Generale has purchased 65,000 equity shares in Divi's Laboratories from Morgan Stanley Asia Singapore at Rs 12,575.47 per share, in a transaction valued at Rs 81.74 crore.",
+    "news": [],
+    "also": ""
+   },
+   {
+    "symbol": "JSLL",
+    "name": "Jeena Sikho Lifecare",
+    "mis": 5.0,
+    "match": "jeena sikho lifecare",
+    "text": "Jeena Sikho Lifecare Oregano Life has sold 7.09 lakh shares in Jeena Sikho Lifecare for Rs 17.5 crore at a price of Rs 246.82 per share.",
     "news": [],
     "also": ""
    },
