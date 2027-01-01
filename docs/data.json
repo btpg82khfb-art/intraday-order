@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T08:59+05:30",
+ "checked": "2027-01-01T09:56+05:30",
  "since": "2026-12-31T15:30+05:30",
  "errors": [],
  "tradable": [
@@ -79,7 +79,7 @@
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html",
   "published": null,
-  "found": "2027-01-01T09:00+05:30",
+  "found": "2027-01-01T09:56+05:30",
   "mentioned": 18,
   "items": [
    {
@@ -90,8 +90,8 @@
     "text": "Stocks in Focus on January 1: Kilburn Engineering, Cupid, Ion Exchange India Rail Vikas Nigam, Bajel Projects, Wipro, Viviana Power Tech, Adani Energy Solutions",
     "news": [
      {
-      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty indicates weak start for 2027; Cupid, Force Motors, Lupin in focus",
-      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-01-2027-alpha-liveblog-14114786.html"
+      "t": "Massive recovery: Cupid shares rise 23% from day's low after strong Q3 business update",
+      "u": "https://www.moneycontrol.com/news/business/markets/massive-recovery-cupid-shares-rise-23-from-day-s-low-after-strong-q3-business-update-14114869.html"
      }
     ],
     "also": ""
@@ -165,12 +165,7 @@
     "mis": 5.0,
     "match": "lupin",
     "text": "NCC, Lupin, Larsen and Toubro, Indian Railway Catering and Tourism Corporation 50+ Live Trades a month",
-    "news": [
-     {
-      "t": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty indicates weak start for 2027; Cupid, Force Motors, Lupin in focus",
-      "u": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-01-2027-alpha-liveblog-14114786.html"
-     }
-    ],
+    "news": [],
     "also": ""
    },
    {
