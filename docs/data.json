@@ -1,8 +1,19 @@
 {
- "checked": "2027-01-01T11:48+05:30",
+ "checked": "2027-01-01T13:01+05:30",
  "since": "2026-12-31T15:30+05:30",
  "errors": [],
  "tradable": [
+  {
+   "name": "Subex Ltd",
+   "symbol": "SUBEXLTD",
+   "time": "2027-01-01T11:57+05:30",
+   "text": "Subex secured an order from a leading telecommunications operator in Southeast Asia",
+   "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d092cda3-0ff4-41ed-a818-5522b34002db.pdf",
+   "bse": "https://www.bseindia.com/stock-share-price/x/y/532348/",
+   "mis": 5.0,
+   "news": [],
+   "also": ""
+  },
   {
    "name": "Sasken Technologies Ltd",
    "symbol": "SASKEN",
@@ -79,8 +90,8 @@
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January",
   "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html",
   "published": null,
-  "found": "2027-01-01T11:48+05:30",
-  "mentioned": 21,
+  "found": "2027-01-01T13:02+05:30",
+  "mentioned": 24,
   "items": [
    {
     "symbol": "CUPID",
@@ -182,47 +193,89 @@
     "also": ""
    },
    {
-    "symbol": "INFY",
-    "name": "Infosys",
+    "symbol": "APLLTD",
+    "name": "Alembic Pharma",
     "mis": 5.0,
-    "match": "infosys",
-    "text": "Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick",
+    "match": "alembic pharma",
+    "text": "Alembic Pharma shares gain over 1% on USFDA tentative nod for breast cancer drug with $3 billion mar...",
     "news": [
      {
-      "t": "Accumulate Infosys; target of Rs 1531: KR Choksey",
-      "u": "https://www.moneycontrol.com/news/recommendations/accumulate-infosys-targetrs-1531-kr-choksey_17531411.html"
+      "t": "Alembic Pharma shares gain over 1% on USFDA tentative nod for breast cancer drug with $3 billion market",
+      "u": "https://www.moneycontrol.com/news/business/stocks/alembic-pharma-shares-gain-over-1-on-usfda-tentative-nod-for-breast-cancer-drug-with-3-billion-market-14114964.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors",
+    "mis": 5.0,
+    "match": "eicher motors",
+    "text": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
+    "news": [
+     {
+      "t": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in 2027",
+      "u": "https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html"
      },
      {
-      "t": "Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick",
-      "u": "https://www.moneycontrol.com/news/business/stocks/infosys-sees-400-billion-ai-opportunity-by-2030-remains-nomura-s-top-largecap-it-pick-14114928.html"
+      "t": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?",
+      "u": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "DELHIVERY",
-    "name": "Delhivery",
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra",
     "mis": 5.0,
-    "match": "delhivery",
-    "text": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; ch...",
+    "match": "M&M",
+    "text": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
     "news": [
      {
-      "t": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; check ratings",
-      "u": "https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html"
+      "t": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in 2027",
+      "u": "https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html"
      }
     ],
     "also": ""
    },
    {
-    "symbol": "MEESHO",
-    "name": "Meesho",
+    "symbol": "PETRONET",
+    "name": "Petronet Lng",
     "mis": 5.0,
-    "match": "meesho",
-    "text": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; ch...",
+    "match": "petronet lng",
+    "text": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
     "news": [
      {
-      "t": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; check ratings",
-      "u": "https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html"
+      "t": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+      "u": "https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corp  Lt",
+    "mis": 5.0,
+    "match": "BPCL",
+    "text": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+    "news": [
+     {
+      "t": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+      "u": "https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html"
+     }
+    ],
+    "also": ""
+   },
+   {
+    "symbol": "GAIL",
+    "name": "Gail (India)",
+    "mis": 5.0,
+    "match": "GAIL",
+    "text": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+    "news": [
+     {
+      "t": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+      "u": "https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html"
      }
     ],
     "also": ""
